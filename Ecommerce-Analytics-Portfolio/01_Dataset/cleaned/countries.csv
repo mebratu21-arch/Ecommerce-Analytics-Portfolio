@@ -1,0 +1,26 @@
+country_code,country_name,region,sub_region,currency_code,vat_tax_rate,shipping_zone,base_shipping_fee_usd,avg_delivery_days,primary_warehouse,market_tier,free_shipping_threshold_usd,is_eu_member
+AE,United Arab Emirates,Middle East,Western Asia,AED,0.05,Zone 3,13.49,6,WH-EU,Tier 2,120.0,No
+AT,Austria,Europe,Western Europe,EUR,0.2,Zone 1,6.49,3,WH-EU,Tier 2,80.0,Yes
+AU,Australia,Asia-Pacific,Oceania,AUD,0.1,Zone 3,13.99,6,WH-APAC,Tier 1,110.0,No
+BE,Belgium,Europe,Western Europe,EUR,0.21,Zone 1,5.49,3,WH-EU,Tier 2,75.0,Yes
+BR,Brazil,Latin America,South America,BRL,0.17,Zone 4,18.99,10,WH-NA,Tier 2,150.0,No
+CA,Canada,North America,Northern America,CAD,0.13,Zone 2,8.99,5,WH-NA,Tier 1,100.0,No
+CH,Switzerland,Europe,Western Europe,CHF,0.081,Zone 2,9.99,4,WH-EU,Tier 1,110.0,No
+DE,Germany,Europe,Western Europe,EUR,0.19,Zone 1,5.99,3,WH-EU,Tier 1,75.0,Yes
+DK,Denmark,Europe,Northern Europe,DKK,0.25,Zone 2,8.49,4,WH-EU,Tier 2,95.0,Yes
+ES,Spain,Europe,Southern Europe,EUR,0.21,Zone 2,7.99,4,WH-EU,Tier 1,90.0,Yes
+FR,France,Europe,Western Europe,EUR,0.2,Zone 1,6.49,4,WH-EU,Tier 1,80.0,Yes
+GB,United Kingdom,Europe,Northern Europe,GBP,0.2,Zone 1,6.49,3,WH-EU,Tier 1,80.0,No
+IE,Ireland,Europe,Northern Europe,EUR,0.23,Zone 2,7.49,4,WH-EU,Tier 2,90.0,Yes
+IN,India,Asia-Pacific,Southern Asia,INR,0.18,Zone 3,11.49,7,WH-APAC,Tier 2,95.0,No
+IT,Italy,Europe,Southern Europe,EUR,0.22,Zone 2,7.99,4,WH-EU,Tier 1,90.0,Yes
+JP,Japan,Asia-Pacific,Eastern Asia,JPY,0.1,Zone 2,9.49,5,WH-APAC,Tier 1,100.0,No
+KR,South Korea,Asia-Pacific,Eastern Asia,KRW,0.1,Zone 2,9.49,5,WH-APAC,Tier 2,100.0,No
+MX,Mexico,Latin America,Central America,MXN,0.16,Zone 3,12.99,7,WH-NA,Tier 2,125.0,No
+NL,Netherlands,Europe,Western Europe,EUR,0.21,Zone 1,4.99,2,WH-EU,Tier 1,70.0,Yes
+NO,Norway,Europe,Northern Europe,NOK,0.25,Zone 3,11.99,5,WH-EU,Tier 2,120.0,No
+NZ,New Zealand,Asia-Pacific,Oceania,NZD,0.15,Zone 4,15.99,8,WH-APAC,Tier 3,130.0,No
+PL,Poland,Europe,Eastern Europe,PLN,0.23,Zone 2,7.49,4,WH-EU,Tier 2,85.0,Yes
+SE,Sweden,Europe,Northern Europe,SEK,0.25,Zone 2,8.99,5,WH-EU,Tier 2,100.0,Yes
+SG,Singapore,Asia-Pacific,South-Eastern Asia,SGD,0.09,Zone 1,4.99,2,WH-APAC,Tier 1,65.0,No
+US,United States,North America,Northern America,USD,0.08,Zone 1,5.99,3,WH-NA,Tier 1,75.0,No

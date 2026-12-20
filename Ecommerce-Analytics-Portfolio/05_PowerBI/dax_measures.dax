@@ -1,0 +1,212 @@
+// ============================================================================
+// GlobalShop Online — Production Power BI DAX Library
+// File    : 05_PowerBI/dax_measures.dax
+// Dataset : 01_Dataset/cleaned/ (100% SYNTHETIC, FY2024–FY2025, USD)
+//
+// REVENUE INTEGRITY RULES:
+//   - Cancelled orders (order_status = "Cancelled") excluded from sales/KPIs.
+//   - Returned items (is_returned = "Yes") excluded from Net Kept Revenue.
+//   - Order-level revenue aggregated on `orders`; line/category/product revenue
+//     aggregated strictly on `order_items` (avoids 1:N join fan-out!).
+// ============================================================================
+
+// ----------------------------------------------------------------------------
+// 1. CALCULATED DATE TABLE (Mark as Date Table -> Column: DateTable[Date])
+//    Sort MonthName by MonthNum, and YearMonth by YearMonthSort!
+// ----------------------------------------------------------------------------
+DateTable =
+VAR MinDate = DATE(2024, 1, 1)
+VAR MaxDate = DATE(2025, 12, 31)
+RETURN
+ADDCOLUMNS(
+    CALENDAR(MinDate, MaxDate),
+    "Year",          YEAR([Date]),
+    "Quarter",       "Q" & QUARTER([Date]),
+    "QuarterSort",   YEAR([Date]) * 10 + QUARTER([Date]),
+    "MonthNum",      MONTH([Date]),
+    "MonthName",     FORMAT([Date], "MMM"),
+    "MonthFull",     FORMAT([Date], "MMMM"),
+    "YearMonth",     FORMAT([Date], "YYYY-MM"),
+    "YearMonthSort", YEAR([Date]) * 100 + MONTH([Date]),
+    "WeekdayNum",    WEEKDAY([Date], 2),
+    "Weekday",       FORMAT([Date], "ddd"),
+    "IsWeekend",     IF(WEEKDAY([Date], 2) >= 6, "Weekend", "Weekday")
+)
+
+// ----------------------------------------------------------------------------
+// 2. CORE REQUESTED KPI MEASURES (Place in a dedicated `_Measures` table)
+// ----------------------------------------------------------------------------
+
+// Net Kept Merchandise Revenue (excl. Cancelled orders & Returned items)
+// Verified overall value: $6,548,551.11
+Total Revenue =
+CALCULATE(
+    SUM(order_items[line_total_usd]),
+    orders[order_status] <> "Cancelled",
+    order_items[is_returned] = "No"
+)
+
+// Valid Non-Cancelled Orders (order header grain)
+// Verified overall value: 18,687
+Total Orders =
+CALCULATE(
+    DISTINCTCOUNT(orders[order_id]),
+    orders[order_status] <> "Cancelled"
+)
+
+// Orders with >= 1 Kept Item (safe when slicing by Product / Category!)
+// Verified overall value: 18,407
+Orders with Kept Items =
+CALCULATE(
+    DISTINCTCOUNT(order_items[order_id]),
+    orders[order_status] <> "Cancelled",
+    order_items[is_returned] = "No"
+)
+
+// Unique Buying Customers with >= 1 non-cancelled order (NEVER count invoices!)
+// Verified overall value: 3,921
+Total Customers =
+CALCULATE(
+    DISTINCTCOUNT(orders[customer_id]),
+    orders[order_status] <> "Cancelled"
+)
+
+// Average Order Value (Net Kept Revenue per Order with Kept Item)
+// Verified overall value: $355.76 (vs. $350.43 over all valid orders; $431.56 billed incl. shipping/tax)
+Average Order Value =
+DIVIDE([Total Revenue], [Orders with Kept Items], BLANK())
+
+// Order-Level Billed AOV (includes shipping & tax, excludes Cancelled)
+// Verified overall value: $431.56
+Billed AOV =
+DIVIDE(
+    CALCULATE(SUM(orders[order_total_usd]), orders[order_status] <> "Cancelled"),
+    [Total Orders],
+    BLANK()
+)
+
+// Monthly Revenue (respects visual filter context on DateTable[YearMonth])
+Monthly Revenue =
+[Total Revenue]
+
+// Previous Month Revenue (requires contiguous DateTable marked as Date Table!)
+// Verified 2025-11 -> $529,155.49 | 2025-12 -> prev = $529,155.49, current = $419,264.13
+Previous Month Revenue =
+CALCULATE(
+    [Total Revenue],
+    DATEADD(DateTable[Date], -1, MONTH)
+)
+
+// Month-over-Month Revenue Growth % (returns BLANK on first month, never -100%!)
+// Verified 2025-11: +76.4% | 2025-12: -20.8%
+Revenue Growth % =
+VAR CurrentRev = [Monthly Revenue]
+VAR PrevRev    = [Previous Month Revenue]
+RETURN
+IF(
+    NOT ISBLANK(PrevRev) && PrevRev <> 0,
+    DIVIDE(CurrentRev - PrevRev, PrevRev)
+)
+
+// Repeat Customers (>= 2 distinct non-cancelled orders in current filter context)
+// Verified overall value: 2,979
+Repeat Customers =
+COUNTROWS(
+    FILTER(
+        VALUES(orders[customer_id]),
+        CALCULATE(
+            DISTINCTCOUNT(orders[order_id]),
+            orders[order_status] <> "Cancelled"
+        ) >= 2
+    )
+)
+
+// Repeat Customer Rate % (valid buyers with >= 2 orders / all active buyers)
+// Verified overall value: 76.0%
+Repeat Customer Rate =
+DIVIDE([Repeat Customers], [Total Customers], BLANK())
+
+// Product Rank (respects Category, Country, Date slicers!)
+Product Rank =
+IF(
+    HASONEVALUE(products[product_name]),
+    RANKX(
+        ALLSELECTED(products[product_name]),
+        [Total Revenue],
+        ,
+        DESC,
+        DENSE
+    )
+)
+
+// Top 10 Products Revenue (uses KEEPFILTERS so every bar keeps its own value!)
+// Verified overall Top 10 sum: $1,413,960.57 (21.6% of total kept revenue)
+Top 10 Products Revenue =
+CALCULATE(
+    [Total Revenue],
+    KEEPFILTERS(
+        TOPN(
+            10,
+            ALLSELECTED(products[product_name]),
+            [Total Revenue],
+            DESC
+        )
+    )
+)
+
+// ----------------------------------------------------------------------------
+// 3. EXECUTIVE BONUS MEASURES (Profitability, Risk & Time Intelligence)
+// ----------------------------------------------------------------------------
+
+// Verified overall value: $3,139,288.06
+Total Gross Profit =
+CALCULATE(
+    SUM(order_items[line_profit_usd]),
+    orders[order_status] <> "Cancelled",
+    order_items[is_returned] = "No"
+)
+
+// Verified overall value: 47.9%
+Gross Margin % =
+DIVIDE([Total Gross Profit], [Total Revenue], BLANK())
+
+// Verified overall value: 1,313 (6.6% of all 20,000 invoices)
+Cancelled Orders =
+CALCULATE(
+    DISTINCTCOUNT(orders[order_id]),
+    orders[order_status] = "Cancelled"
+)
+
+Cancel Rate % =
+DIVIDE([Cancelled Orders], DISTINCTCOUNT(orders[order_id]), BLANK())
+
+// Line-Item Return Rate % (among non-cancelled orders) — Verified: 6.1%
+Item Return Rate % =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(order_items),
+        orders[order_status] <> "Cancelled",
+        order_items[is_returned] = "Yes"
+    ),
+    CALCULATE(
+        COUNTROWS(order_items),
+        orders[order_status] <> "Cancelled"
+    ),
+    BLANK()
+)
+
+// Year-to-Date & Prior-Year Revenue
+YTD Revenue =
+TOTALYTD([Total Revenue], DateTable[Date])
+
+Prior Year Revenue =
+CALCULATE([Total Revenue], SAMEPERIODLASTYEAR(DateTable[Date]))
+
+YoY Revenue Growth % =
+VAR PY = [Prior Year Revenue]
+RETURN
+IF(NOT ISBLANK(PY) && PY <> 0, DIVIDE([Total Revenue] - PY, PY))
+
+// Dynamic KPI Subtitle (for executive card context)
+Selected Date Label =
+FORMAT(MIN(DateTable[Date]), "MMM YYYY") & " – " & FORMAT(MAX(DateTable[Date]), "MMM YYYY")

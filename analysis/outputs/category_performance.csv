@@ -1,0 +1,9 @@
+category,line_items,units_sold,returned_items,net_revenue_usd,gross_profit_usd,return_rate_pct,margin_pct
+Electronics,7859,11614,472,2750524.13,1041863.49,6.01,37.88
+Apparel & Fashion,9383,13861,1148,1170598.04,689579.03,12.23,58.91
+Sports & Outdoors,5999,8835,343,1075929.86,528537.66,5.72,49.12
+Home & Kitchen,7775,11557,417,922527.75,453033.39,5.36,49.11
+Beauty & Personal Care,5423,8060,195,411407.92,279367.55,3.6,67.91
+Toys & Games,4072,5999,123,345300.38,186143.58,3.02,53.91
+Pet Supplies,3226,4782,113,220894.32,126722.07,3.5,57.37
+Books & Stationery,3625,5289,77,106378.76,59017.75,2.12,55.48

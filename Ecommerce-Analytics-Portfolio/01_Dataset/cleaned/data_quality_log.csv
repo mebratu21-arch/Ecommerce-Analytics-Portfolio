@@ -1,0 +1,34 @@
+table_name,column_name,issue_type,cleaning_action,rows_affected
+Customers,customer_id,Duplicate Records,Removed duplicate rows by customer_id (kept first),60
+Products,product_id,Duplicate Records,Removed duplicate rows by product_id (kept first),8
+Orders,order_id,Duplicate Records,Removed duplicate rows by order_id (kept first),120
+Order_Items,order_item_id,Duplicate Records,Removed duplicate rows by order_item_id (kept first),150
+Payments,payment_id,Duplicate Records,Removed duplicate rows by payment_id (kept first),80
+Returns,return_id,Duplicate Records,Removed duplicate rows by return_id (kept first),30
+Marketing,campaign_id,Duplicate Records,Removed duplicate rows by campaign_id (kept first),6
+Inventory,inventory_id,Duplicate Records,Removed duplicate rows by inventory_id (kept first),15
+Customers,country_code,Casing / Whitespace,Trimmed whitespace and uppercased ISO code,57
+Customers,email,Casing / Whitespace,Trimmed whitespace and lowercased email,101
+Customers,email,Missing Values,Preserved genuine NULLs (unrecoverable PII),160
+Customers,city,Casing / Whitespace,Trimmed whitespace and standardized title case,125
+Customers,city,Missing Values,Imputed missing city with country modal/default city,110
+Customers,phone,Placeholder Token,Converted 'N/A' / blank tokens to proper NULL,0
+Customers,phone,Missing Values,Preserved honest NULLs (unrecoverable PII),265
+Customers,gender,Missing / Placeholder,Standardized NULL & 'unknown' to 'Prefer not to say',200
+Customers,date_of_birth,Missing Values,Preserved honest NULLs (unrecoverable PII),125
+Customers,postal_code,Missing Values,Preserved honest NULLs (unrecoverable address),140
+Products,category,Casing / Whitespace,Trimmed and standardized to canonical category names,20
+Products,brand,Missing Values,Imputed missing brand with 'Generic / Unbranded',10
+Products,rating_avg,Missing Values,Imputed missing ratings with category median,16
+Products,weight_kg,Missing Values,Imputed missing weight with category median,12
+Order_Items,line_total_usd,Missing Calculated Field,Recomputed exact gross_line_amount_usd - discount_amount_usd,40
+Orders,order_status,Casing / Whitespace,Trimmed and standardized canonical order status,400
+Orders,shipping_city,Missing Values,Imputed from Customers.city via customer_id lookup,440
+Orders,sales_channel,Missing Values,Imputed with modal channel ('Web Desktop'),360
+Orders,order_total_usd,Missing Calculated Field,Recomputed exact net_subtotal + shipping_fee + tax_amount,25
+Payments,payment_method,Casing / Whitespace,Trimmed and standardized canonical payment method,360
+Payments,transaction_ref,Missing Values,Preserved honest NULLs (missing external gateway ref),400
+Returns,item_condition,Missing Values,Standardized NULL to 'Not Inspected',57
+Returns,customer_comment,Missing Values,Standardized NULL to 'No comment provided' for NLP pipelines,129
+Marketing,impressions,Missing Calculated Field,Recomputed exact clicks / (ctr_pct / 100),6
+Inventory,last_restock_date,Missing Values,Preserved honest NULLs (missing historical receipt date),30

@@ -1,0 +1,15 @@
+{
+  "name": "GlobalShop Online Executive Theme",
+  "dataColors": ["#1B365D", "#2E6B9E", "#14B8A6", "#7C3AED", "#D97706", "#059669", "#DC2626", "#64748B"],
+  "background": "#F8FAFC",
+  "foreground": "#1E293B",
+  "tableAccent": "#1B365D",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 6 }]
+      }
+    }
+  }
+}

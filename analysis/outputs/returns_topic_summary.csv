@@ -1,0 +1,64 @@
+category,llm_topic,llm_sentiment,return_count,refund_usd
+Electronics,Sizing & Fit Expectation,Mixed,128,48683.78
+Apparel & Fashion,Sizing & Fit Expectation,Mixed,317,45850.76
+Electronics,Product Quality / Defect,Negative,89,40681.9
+Apparel & Fashion,Changed Mind / Voluntary,Neutral,233,35324.35
+Electronics,Changed Mind / Voluntary,Neutral,97,34744.79
+Apparel & Fashion,Product Quality / Defect,Negative,230,33189.72
+Electronics,Listing Accuracy,Negative,52,22163.36
+Apparel & Fashion,Listing Accuracy,Negative,115,19094.16
+Sports & Outdoors,Sizing & Fit Expectation,Mixed,80,17619.51
+Electronics,Shipping / Delivery Delay,Negative,30,14732.7
+Sports & Outdoors,Product Quality / Defect,Negative,74,14429.04
+Home & Kitchen,Sizing & Fit Expectation,Mixed,106,13719.52
+Sports & Outdoors,Changed Mind / Voluntary,Neutral,62,13310.93
+Apparel & Fashion,Shipping / Delivery Delay,Negative,78,12627.43
+Electronics,Price Sensitivity,Mixed,31,10673.3
+Sports & Outdoors,Listing Accuracy,Negative,40,10641.66
+Electronics,Fulfillment Pick/Pack Error,Negative,25,10608.27
+Home & Kitchen,Changed Mind / Voluntary,Neutral,72,9074.18
+Apparel & Fashion,Price Sensitivity,Mixed,64,8776.47
+Home & Kitchen,Product Quality / Defect,Negative,80,8708.18
+Apparel & Fashion,Fulfillment Pick/Pack Error,Negative,58,7911.37
+Apparel & Fashion,No Feedback,Neutral / Missing,53,6656.97
+Electronics,No Feedback,Neutral / Missing,20,5706.27
+Home & Kitchen,Shipping / Delivery Delay,Negative,37,5583.34
+Sports & Outdoors,Shipping / Delivery Delay,Negative,27,5096.33
+Sports & Outdoors,Price Sensitivity,Mixed,25,4356.9800000000005
+Home & Kitchen,Fulfillment Pick/Pack Error,Negative,30,4085.1
+Beauty & Personal Care,Sizing & Fit Expectation,Mixed,51,4066.41
+Home & Kitchen,Listing Accuracy,Negative,41,3845.54
+Sports & Outdoors,Fulfillment Pick/Pack Error,Negative,20,3784.06
+Home & Kitchen,Price Sensitivity,Mixed,30,3581.08
+Beauty & Personal Care,Changed Mind / Voluntary,Neutral,40,3435.56
+Beauty & Personal Care,Product Quality / Defect,Negative,40,3103.37
+Sports & Outdoors,No Feedback,Neutral / Missing,15,3008.78
+Toys & Games,Changed Mind / Voluntary,Neutral,26,3001.94
+Toys & Games,Product Quality / Defect,Negative,22,2954.14
+Home & Kitchen,No Feedback,Neutral / Missing,21,2149.87
+Toys & Games,Sizing & Fit Expectation,Mixed,26,2139.96
+Toys & Games,Fulfillment Pick/Pack Error,Negative,12,1871.52
+Beauty & Personal Care,Fulfillment Pick/Pack Error,Negative,15,1800.3700000000001
+Pet Supplies,Changed Mind / Voluntary,Neutral,24,1706.51
+Pet Supplies,Sizing & Fit Expectation,Mixed,31,1702.71
+Beauty & Personal Care,Shipping / Delivery Delay,Negative,15,1595.4
+Beauty & Personal Care,Listing Accuracy,Negative,14,1395.96
+Pet Supplies,Product Quality / Defect,Negative,17,1382.16
+Toys & Games,Listing Accuracy,Negative,16,1274.58
+Pet Supplies,No Feedback,Neutral / Missing,8,1118.56
+Beauty & Personal Care,Price Sensitivity,Mixed,17,1034.45
+Toys & Games,Price Sensitivity,Mixed,9,960.5400000000001
+Pet Supplies,Listing Accuracy,Negative,11,940.0799999999999
+Toys & Games,No Feedback,Neutral / Missing,8,787.68
+Pet Supplies,Shipping / Delivery Delay,Negative,9,701.0500000000001
+Books & Stationery,Product Quality / Defect,Negative,17,639.08
+Books & Stationery,Changed Mind / Voluntary,Neutral,16,610.33
+Pet Supplies,Fulfillment Pick/Pack Error,Negative,5,573.51
+Books & Stationery,Sizing & Fit Expectation,Mixed,16,559.66
+Pet Supplies,Price Sensitivity,Mixed,8,528.45
+Books & Stationery,Listing Accuracy,Negative,17,514.48
+Toys & Games,Shipping / Delivery Delay,Negative,4,513.1
+Books & Stationery,Shipping / Delivery Delay,Negative,4,230.59
+Books & Stationery,Price Sensitivity,Mixed,6,169.6
+Beauty & Personal Care,No Feedback,Neutral / Missing,3,63.69
+Books & Stationery,No Feedback,Neutral / Missing,1,18.35

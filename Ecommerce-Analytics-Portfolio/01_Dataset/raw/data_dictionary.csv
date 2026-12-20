@@ -1,0 +1,151 @@
+table_name,column_name,data_type,key_constraint,nullable,example_value,description,is_synthetic_note
+Countries,country_code,CHAR(2),PK,No,US,ISO 3166-1 alpha-2 country code,Synthetic - GlobalShop Online
+Countries,country_name,VARCHAR(60),None,No,United States,Full English country name,Synthetic - GlobalShop Online
+Countries,region,VARCHAR(30),None,No,North America,"Broad geographic region (North America, Europe, Asia-Pacific, etc.)",Synthetic - GlobalShop Online
+Countries,sub_region,VARCHAR(40),None,No,Northern America,Geographic sub-region,Synthetic - GlobalShop Online
+Countries,currency_code,CHAR(3),None,No,USD,ISO 4217 local currency code,Synthetic - GlobalShop Online
+Countries,vat_tax_rate,"DECIMAL(5,3)",None,No,0.08,Applied sales tax / VAT rate used to calculate order tax,Synthetic - GlobalShop Online
+Countries,shipping_zone,VARCHAR(10),None,No,Zone 1,Fulfillment shipping zone tier (Zone 1-4),Synthetic - GlobalShop Online
+Countries,base_shipping_fee_usd,"DECIMAL(8,2)",None,No,5.99,Standard shipping fee in USD below free-shipping threshold,Synthetic - GlobalShop Online
+Countries,avg_delivery_days,INT,None,No,3,Average transit time in calendar days,Synthetic - GlobalShop Online
+Countries,primary_warehouse,VARCHAR(10),None,No,WH-NA,"Default fulfillment center code (WH-NA, WH-EU, WH-APAC)",Synthetic - GlobalShop Online
+Countries,market_tier,VARCHAR(10),None,No,Tier 1,Commercial market tier (Tier 1-3),Synthetic - GlobalShop Online
+Countries,free_shipping_threshold_usd,"DECIMAL(8,2)",None,No,75.0,Minimum net subtotal in USD for free standard shipping,Synthetic - GlobalShop Online
+Countries,is_eu_member,VARCHAR(3),None,No,No,European Union membership flag (Yes/No),Synthetic - GlobalShop Online
+Customers,customer_id,VARCHAR(12),PK,No,CUST-00001,Unique customer identifier (CUST-00001..CUST-05000),Synthetic - GlobalShop Online
+Customers,first_name,VARCHAR(50),None,No,Daniel,Synthetic customer first name,Synthetic - GlobalShop Online
+Customers,last_name,VARCHAR(50),None,No,Miller,Synthetic customer last name,Synthetic - GlobalShop Online
+Customers,full_name,VARCHAR(100),None,No,Daniel Miller,Combined first and last name,Synthetic - GlobalShop Online
+Customers,email,VARCHAR(120),UNIQUE,Yes (Raw),daniel.miller1@example.com,Synthetic email using RFC 2606 @example.* reserved domains,Synthetic - GlobalShop Online
+Customers,phone,VARCHAR(30),None,Yes (Raw),+91-555-748-5150,Synthetic international phone number (555 block),Synthetic - GlobalShop Online
+Customers,gender,VARCHAR(25),None,Yes (Raw),Male,Self-reported gender category,Synthetic - GlobalShop Online
+Customers,date_of_birth,DATE,None,Yes (Raw),1973-12-24,Synthetic date of birth (ages 18-76),Synthetic - GlobalShop Online
+Customers,age_group,VARCHAR(10),None,No,45-54,Demographic age bracket derived from date_of_birth,Synthetic - GlobalShop Online
+Customers,country_code,CHAR(2),FK -> Countries,No,IN,Customer primary country,Synthetic - GlobalShop Online
+Customers,city,VARCHAR(60),None,Yes (Raw),Bengaluru,Customer city matching country,Synthetic - GlobalShop Online
+Customers,postal_code,VARCHAR(20),None,Yes (Raw),775518,Synthetic country-formatted postal code,Synthetic - GlobalShop Online
+Customers,signup_date,DATE,None,No,2024-10-09,Account creation date (always <= first order_date),Synthetic - GlobalShop Online
+Customers,acquisition_channel,VARCHAR(30),None,No,Direct,Marketing channel that acquired the customer,Synthetic - GlobalShop Online
+Customers,customer_segment,VARCHAR(20),None,No,Prospect,"RFM-derived behavioral segment (VIP, Regular, At-Risk, New, etc.)",Synthetic - GlobalShop Online
+Customers,loyalty_tier,VARCHAR(15),None,No,Bronze,"Spend/frequency loyalty tier (Bronze, Silver, Gold, Platinum)",Synthetic - GlobalShop Online
+Customers,marketing_opt_in,VARCHAR(3),None,No,Yes,Email/SMS marketing consent flag (Yes/No),Synthetic - GlobalShop Online
+Customers,is_active,VARCHAR(3),None,No,Yes,Active account flag based on recent ordering activity,Synthetic - GlobalShop Online
+Products,product_id,VARCHAR(12),PK,No,PROD-0001,Unique product identifier (PROD-0001..PROD-0500),Synthetic - GlobalShop Online
+Products,sku,VARCHAR(25),UNIQUE,No,ELC-AUD-0001,Stock Keeping Unit code (CAT-SUB-####),Synthetic - GlobalShop Online
+Products,product_name,VARCHAR(120),None,No,SoundPulse Pro Bluetooth Speaker,Realistic synthetic product title,Synthetic - GlobalShop Online
+Products,category,VARCHAR(40),None,No,Electronics,Primary merchandising category (8 categories),Synthetic - GlobalShop Online
+Products,sub_category,VARCHAR(40),None,No,Audio,Secondary product sub-category,Synthetic - GlobalShop Online
+Products,brand,VARCHAR(40),None,Yes (Raw),SoundPulse,Fictional brand name,Synthetic - GlobalShop Online
+Products,unit_cost_usd,"DECIMAL(10,2)",None,No,15.18,Wholesale / COGS cost per unit in USD,Synthetic - GlobalShop Online
+Products,unit_price_usd,"DECIMAL(10,2)",None,No,28.99,Standard retail selling price in USD,Synthetic - GlobalShop Online
+Products,gross_margin_pct,"DECIMAL(5,2)",None,No,47.64,(unit_price - unit_cost) / unit_price * 100,Synthetic - GlobalShop Online
+Products,weight_kg,"DECIMAL(6,2)",None,Yes (Raw),1.69,Packaged shipping weight in kilograms,Synthetic - GlobalShop Online
+Products,rating_avg,"DECIMAL(3,1)",None,Yes (Raw),4.9,Average customer review score (2.8 - 4.9),Synthetic - GlobalShop Online
+Products,review_count,INT,None,No,614,Total number of customer reviews,Synthetic - GlobalShop Online
+Products,launch_date,DATE,None,No,2024-12-07,Product catalog launch date (<= first order_date),Synthetic - GlobalShop Online
+Products,is_discontinued,VARCHAR(3),None,No,No,Whether SKU is discontinued (Yes/No),Synthetic - GlobalShop Online
+Products,supplier_name,VARCHAR(80),None,No,Taipei Nova Components,Fictional upstream supplier company name,Synthetic - GlobalShop Online
+Inventory,inventory_id,VARCHAR(12),PK,No,INV-00001,Unique inventory snapshot record ID,Synthetic - GlobalShop Online
+Inventory,product_id,VARCHAR(12),FK -> Products,No,PROD-0001,Product identifier,Synthetic - GlobalShop Online
+Inventory,warehouse_code,VARCHAR(10),None,No,WH-NA,"Fulfillment center code (WH-NA, WH-EU, WH-APAC)",Synthetic - GlobalShop Online
+Inventory,warehouse_city,VARCHAR(40),None,No,"Newark, US",City and country of warehouse,Synthetic - GlobalShop Online
+Inventory,warehouse_region,VARCHAR(30),None,No,North America,Region served by warehouse,Synthetic - GlobalShop Online
+Inventory,stock_on_hand,INT,None,No,62,Total physical units currently in warehouse,Synthetic - GlobalShop Online
+Inventory,stock_reserved,INT,None,No,4,Units allocated to open/processing orders,Synthetic - GlobalShop Online
+Inventory,stock_available,INT,None,No,58,Sellable units (stock_on_hand - stock_reserved),Synthetic - GlobalShop Online
+Inventory,safety_stock,INT,None,No,13,Minimum buffer stock threshold,Synthetic - GlobalShop Online
+Inventory,reorder_level,INT,None,No,19,Trigger level to issue a purchase order,Synthetic - GlobalShop Online
+Inventory,reorder_quantity,INT,None,No,100,Standard replenishment batch size,Synthetic - GlobalShop Online
+Inventory,lead_time_days,INT,None,No,17,Supplier replenishment lead time in days,Synthetic - GlobalShop Online
+Inventory,unit_cost_usd,"DECIMAL(10,2)",None,No,15.18,Unit valuation cost matching Products.unit_cost_usd,Synthetic - GlobalShop Online
+Inventory,inventory_value_usd,"DECIMAL(12,2)",None,No,941.16,Total stock value (stock_on_hand * unit_cost_usd),Synthetic - GlobalShop Online
+Inventory,last_restock_date,DATE,None,Yes (Raw),2025-12-13,Date of most recent stock receipt,Synthetic - GlobalShop Online
+Inventory,next_restock_date,DATE,None,Yes,2026-01-09,Expected replenishment date (for low/out-of-stock SKUs),Synthetic - GlobalShop Online
+Inventory,stock_status,VARCHAR(20),None,No,In Stock,"In Stock, Low Stock, Out of Stock, Overstock, Discontinued",Synthetic - GlobalShop Online
+Inventory,snapshot_date,DATE,None,No,2025-12-31,Inventory snapshot as-of date (2025-12-31),Synthetic - GlobalShop Online
+Marketing,campaign_id,VARCHAR(12),PK,No,CMP-0001,Unique advertising campaign ID (CMP-0001..CMP-0240),Synthetic - GlobalShop Online
+Marketing,campaign_name,VARCHAR(120),None,No,2024 New Year Reset - Paid Social - Meta (JP),"Descriptive campaign name including year, theme, channel",Synthetic - GlobalShop Online
+Marketing,channel,VARCHAR(30),None,No,Paid Social - Meta,Advertising platform/channel,Synthetic - GlobalShop Online
+Marketing,target_region,VARCHAR(30),None,No,Asia-Pacific,Targeted geographic region,Synthetic - GlobalShop Online
+Marketing,target_country_code,CHAR(2),FK -> Countries,Yes,JP,Specific target country (NULL for Global campaigns),Synthetic - GlobalShop Online
+Marketing,start_date,DATE,None,No,2024-01-07,Campaign start date,Synthetic - GlobalShop Online
+Marketing,end_date,DATE,None,No,2024-01-22,Campaign end date,Synthetic - GlobalShop Online
+Marketing,budget_usd,"DECIMAL(12,2)",None,No,4770.98,Planned campaign budget in USD,Synthetic - GlobalShop Online
+Marketing,spend_usd,"DECIMAL(12,2)",None,No,4214.78,Actual advertising spend in USD,Synthetic - GlobalShop Online
+Marketing,impressions,INT,None,Yes (Raw),445428,Total ad impressions served,Synthetic - GlobalShop Online
+Marketing,clicks,INT,None,No,7130,Total ad clicks generated,Synthetic - GlobalShop Online
+Marketing,conversions,INT,None,No,198,Platform-reported conversions,Synthetic - GlobalShop Online
+Marketing,attributed_revenue_usd,"DECIMAL(12,2)",None,No,14407.61,Marketing-attributed revenue in USD,Synthetic - GlobalShop Online
+Marketing,ctr_pct,"DECIMAL(5,2)",None,No,1.6,Click-Through Rate = clicks / impressions * 100,Synthetic - GlobalShop Online
+Marketing,cpc_usd,"DECIMAL(8,2)",None,No,0.59,Cost Per Click = spend_usd / clicks,Synthetic - GlobalShop Online
+Marketing,cpa_usd,"DECIMAL(8,2)",None,No,21.29,Cost Per Acquisition = spend_usd / conversions,Synthetic - GlobalShop Online
+Marketing,roas,"DECIMAL(6,2)",None,No,3.42,Return on Ad Spend = attributed_revenue_usd / spend_usd,Synthetic - GlobalShop Online
+Marketing,campaign_status,VARCHAR(15),None,No,Completed,Completed or Active,Synthetic - GlobalShop Online
+Orders,order_id,VARCHAR(12),PK,No,ORD-000001,Unique order header ID (ORD-000001..ORD-020000),Synthetic - GlobalShop Online
+Orders,customer_id,VARCHAR(12),FK -> Customers,No,CUST-03290,Purchasing customer ID,Synthetic - GlobalShop Online
+Orders,order_date,DATE,None,No,2024-01-01,Order placement date (2024-01-01 to 2025-12-31),Synthetic - GlobalShop Online
+Orders,order_timestamp,DATETIME,None,No,2024-01-01 20:55:24,Exact synthetic order placement timestamp,Synthetic - GlobalShop Online
+Orders,ship_date,DATE,None,Yes,2024-01-03,Shipment dispatch date (NULL if Cancelled/Processing),Synthetic - GlobalShop Online
+Orders,delivery_date,DATE,None,Yes,2024-01-08,Delivery date (NULL if Cancelled/Processing/Shipped),Synthetic - GlobalShop Online
+Orders,country_code,CHAR(2),FK -> Countries,No,CA,Shipping destination country,Synthetic - GlobalShop Online
+Orders,shipping_city,VARCHAR(60),None,Yes (Raw),Ottawa,Shipping destination city,Synthetic - GlobalShop Online
+Orders,sales_channel,VARCHAR(25),None,Yes (Raw),iOS App,"Ordering platform (Web Desktop, Mobile Web, iOS, Android, Marketplace)",Synthetic - GlobalShop Online
+Orders,campaign_id,VARCHAR(12),FK -> Marketing,Yes,CMP-0006,Attributed marketing campaign (NULL = organic/direct),Synthetic - GlobalShop Online
+Orders,promo_code,VARCHAR(20),None,Yes,SAVE5,Applied promotional discount code,Synthetic - GlobalShop Online
+Orders,order_status,VARCHAR(25),None,No,Delivered,"Delivered, Shipped, Processing, Cancelled, Returned, Partially Returned",Synthetic - GlobalShop Online
+Orders,cancellation_reason,VARCHAR(40),None,Yes,Payment Issue,Reason populated only when order_status = Cancelled,Synthetic - GlobalShop Online
+Orders,item_count,INT,None,No,2,Total units ordered = SUM(Order_Items.quantity),Synthetic - GlobalShop Online
+Orders,gross_subtotal_usd,"DECIMAL(12,2)",None,No,120.0,Pre-discount merchandise total = SUM(gross_line_amount_usd),Synthetic - GlobalShop Online
+Orders,discount_amount_usd,"DECIMAL(12,2)",None,No,0.0,Total line discounts = SUM(Order_Items.discount_amount_usd),Synthetic - GlobalShop Online
+Orders,net_subtotal_usd,"DECIMAL(12,2)",None,No,120.0,Post-discount merchandise subtotal = gross_subtotal - discount,Synthetic - GlobalShop Online
+Orders,shipping_fee_usd,"DECIMAL(8,2)",None,No,0.0,Shipping charge (0 when above free threshold or FREESHIP),Synthetic - GlobalShop Online
+Orders,tax_amount_usd,"DECIMAL(10,2)",None,No,15.6,"VAT/sales tax = ROUND(net_subtotal * vat_tax_rate, 2)",Synthetic - GlobalShop Online
+Orders,order_total_usd,"DECIMAL(12,2)",None,Yes (Raw),135.6,Grand total billed = net_subtotal + shipping + tax,Synthetic - GlobalShop Online
+Orders,cogs_total_usd,"DECIMAL(12,2)",None,No,64.76,Total cost of goods sold = SUM(Order_Items.line_cost_usd),Synthetic - GlobalShop Online
+Orders,gross_profit_usd,"DECIMAL(12,2)",None,No,55.24,Merchandise gross profit = net_subtotal - cogs_total,Synthetic - GlobalShop Online
+Orders,warehouse_code,VARCHAR(10),None,No,WH-NA,Fulfillment warehouse fulfilling this order,Synthetic - GlobalShop Online
+Order_Items,order_item_id,VARCHAR(12),PK,No,OI-0000001,Unique line-item ID (OI-0000001..OI-005xxxx),Synthetic - GlobalShop Online
+Order_Items,order_id,VARCHAR(12),FK -> Orders,No,ORD-000001,Parent order ID,Synthetic - GlobalShop Online
+Order_Items,product_id,VARCHAR(12),FK -> Products,No,PROD-0241,Purchased product ID,Synthetic - GlobalShop Online
+Order_Items,quantity,INT,None,No,2,Units ordered for this line item (1-4),Synthetic - GlobalShop Online
+Order_Items,unit_price_usd,"DECIMAL(10,2)",None,No,60.0,Unit selling price matching Products.unit_price_usd,Synthetic - GlobalShop Online
+Order_Items,unit_cost_usd,"DECIMAL(10,2)",None,No,32.38,Unit cost matching Products.unit_cost_usd,Synthetic - GlobalShop Online
+Order_Items,discount_pct,"DECIMAL(4,2)",None,No,0.0,Applied discount fraction (0.00 to 0.20),Synthetic - GlobalShop Online
+Order_Items,gross_line_amount_usd,"DECIMAL(12,2)",None,No,120.0,quantity * unit_price_usd,Synthetic - GlobalShop Online
+Order_Items,discount_amount_usd,"DECIMAL(12,2)",None,No,0.0,"ROUND(gross_line_amount_usd * discount_pct, 2)",Synthetic - GlobalShop Online
+Order_Items,line_total_usd,"DECIMAL(12,2)",None,Yes (Raw),120.0,Net line revenue = gross_line_amount - discount_amount,Synthetic - GlobalShop Online
+Order_Items,line_cost_usd,"DECIMAL(12,2)",None,No,64.76,Line COGS = quantity * unit_cost_usd,Synthetic - GlobalShop Online
+Order_Items,line_profit_usd,"DECIMAL(12,2)",None,No,55.24,Line gross profit = line_total - line_cost,Synthetic - GlobalShop Online
+Order_Items,is_returned,VARCHAR(3),None,No,No,"Yes if item appears in Returns table, else No",Synthetic - GlobalShop Online
+Payments,payment_id,VARCHAR(12),PK,No,PAY-000001,Unique payment transaction ID (PAY-000001..PAY-020000),Synthetic - GlobalShop Online
+Payments,order_id,VARCHAR(12),FK -> Orders,No,ORD-000001,1:1 reference to Orders.order_id,Synthetic - GlobalShop Online
+Payments,customer_id,VARCHAR(12),FK -> Customers,No,CUST-03290,Customer ID,Synthetic - GlobalShop Online
+Payments,payment_date,DATE,None,No,2024-01-01,Payment authorization/settlement date,Synthetic - GlobalShop Online
+Payments,payment_method,VARCHAR(35),None,No,PayPal,"Visa, Mastercard, PayPal, Apple Pay, Google Pay, Debit, Klarna, Bank",Synthetic - GlobalShop Online
+Payments,card_brand,VARCHAR(20),None,Yes,Visa,Card network brand (NULL for non-card methods),Synthetic - GlobalShop Online
+Payments,payment_status,VARCHAR(25),None,No,Paid,"Paid, Partially Refunded, Refunded, Voided",Synthetic - GlobalShop Online
+Payments,currency_code,CHAR(3),None,No,CAD,Customer local currency code (amounts normalized in USD),Synthetic - GlobalShop Online
+Payments,order_total_usd,"DECIMAL(12,2)",None,No,135.6,Order total matching Orders.order_total_usd,Synthetic - GlobalShop Online
+Payments,amount_charged_usd,"DECIMAL(12,2)",None,No,135.6,"Captured payment (0.00 if Voided, else order_total_usd)",Synthetic - GlobalShop Online
+Payments,refund_amount_usd,"DECIMAL(12,2)",None,No,0.0,Total refunded amount in USD,Synthetic - GlobalShop Online
+Payments,net_collected_usd,"DECIMAL(12,2)",None,No,135.6,amount_charged_usd - refund_amount_usd,Synthetic - GlobalShop Online
+Payments,processing_fee_usd,"DECIMAL(10,2)",None,No,5.1,Gateway processing fee in USD,Synthetic - GlobalShop Online
+Payments,installments,INT,None,No,1,"Number of payment installments (4 for Klarna BNPL, else 1)",Synthetic - GlobalShop Online
+Payments,transaction_ref,VARCHAR(25),UNIQUE,Yes (Raw),TXN-EF15F0BD00,Synthetic payment gateway reference code,Synthetic - GlobalShop Online
+Returns,return_id,VARCHAR(12),PK,No,RET-00001,Unique return authorization ID,Synthetic - GlobalShop Online
+Returns,order_id,VARCHAR(12),FK -> Orders,No,ORD-000004,Parent order ID,Synthetic - GlobalShop Online
+Returns,order_item_id,VARCHAR(12),FK -> Order_Items,No,OI-0000005,Returned line item ID (unique in Cleaned),Synthetic - GlobalShop Online
+Returns,customer_id,VARCHAR(12),FK -> Customers,No,CUST-04012,Customer requesting return,Synthetic - GlobalShop Online
+Returns,product_id,VARCHAR(12),FK -> Products,No,PROD-0252,Returned product ID,Synthetic - GlobalShop Online
+Returns,return_request_date,DATE,None,No,2024-02-04,Date customer initiated return,Synthetic - GlobalShop Online
+Returns,return_completed_date,DATE,None,Yes,2024-02-06,Date return processed/refunded (NULL if still In Transit/Approved),Synthetic - GlobalShop Online
+Returns,quantity_returned,INT,None,No,4,Units returned for this line item,Synthetic - GlobalShop Online
+Returns,return_reason,VARCHAR(40),None,No,Item Not as Described,Categorized return reason,Synthetic - GlobalShop Online
+Returns,item_condition,VARCHAR(25),None,Yes (Raw),Used,"Inspection condition (Unopened/New, Opened - Like New, Used, Damaged)",Synthetic - GlobalShop Online
+Returns,restockable,VARCHAR(3),None,No,No,Whether item can return to sellable inventory (Yes/No),Synthetic - GlobalShop Online
+Returns,return_status,VARCHAR(15),None,No,Completed,"Completed, Approved, or In Transit",Synthetic - GlobalShop Online
+Returns,refund_subtotal_usd,"DECIMAL(12,2)",None,No,595.96,Returned merchandise net subtotal in USD,Synthetic - GlobalShop Online
+Returns,refund_tax_usd,"DECIMAL(10,2)",None,No,47.68,Refunded VAT/sales tax in USD,Synthetic - GlobalShop Online
+Returns,refund_amount_usd,"DECIMAL(12,2)",None,No,643.64,Total refund = refund_subtotal_usd + refund_tax_usd,Synthetic - GlobalShop Online
+Returns,refund_method,VARCHAR(30),None,No,Original Payment Method,Original Payment Method or Store Credit,Synthetic - GlobalShop Online
+Returns,customer_comment,VARCHAR(255),None,Yes (Raw),Missing an accessory that I thought was included.,Synthetic free-text feedback ideal for LLM sentiment/topic analysis,Synthetic - GlobalShop Online

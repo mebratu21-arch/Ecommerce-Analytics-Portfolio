@@ -1,0 +1,1326 @@
+{
+  "dataset_name": "GlobalShop Online Synthetic E-Commerce Dataset",
+  "is_synthetic": true,
+  "disclaimer": "100% synthetic dataset created for portfolio, educational, analytics, SQL, Python, Excel 365, Power BI, and LLM integration purposes. No real customer or company data is included.",
+  "generated_at": "2026-12-20 19:05:47",
+  "date_range": {
+    "start": "2024-01-01",
+    "end": "2025-12-31"
+  },
+  "currency": "USD",
+  "random_seed": 42,
+  "raw_row_counts": {
+    "Customers": 5060,
+    "Products": 508,
+    "Orders": 20120,
+    "Order_Items": 50834,
+    "Payments": 20080,
+    "Returns": 2918,
+    "Marketing": 246,
+    "Inventory": 1515,
+    "Countries": 25
+  },
+  "clean_row_counts": {
+    "Customers": 5000,
+    "Products": 500,
+    "Orders": 20000,
+    "Order_Items": 50684,
+    "Payments": 20000,
+    "Returns": 2888,
+    "Marketing": 240,
+    "Inventory": 1500,
+    "Countries": 25
+  },
+  "injected_raw_issues": {
+    "customers_null_email": 160,
+    "customers_null_phone": 240,
+    "customers_null_gender": 180,
+    "customers_null_dob": 125,
+    "customers_null_city": 110,
+    "customers_null_postal": 140,
+    "customers_case_ws_email": 150,
+    "customers_case_ws_city": 125,
+    "customers_case_ws_country": 75,
+    "customers_placeholder_phone": 25,
+    "customers_placeholder_gender": 20,
+    "products_null_rating": 16,
+    "products_null_weight": 12,
+    "products_null_brand": 10,
+    "products_case_ws_category": 20,
+    "orders_null_city": 440,
+    "orders_null_channel": 360,
+    "orders_case_ws_status": 400,
+    "orders_blank_total_recomputable": 25,
+    "order_items_blank_linetotal_recomputable": 40,
+    "payments_null_txn_ref": 400,
+    "payments_case_ws_method": 360,
+    "returns_null_comment": 129,
+    "returns_null_condition": 57,
+    "marketing_null_impressions": 6,
+    "inventory_null_last_restock": 30,
+    "customers_duplicates": 60,
+    "products_duplicates": 8,
+    "orders_duplicates": 120,
+    "order_items_duplicates": 150,
+    "payments_duplicates": 80,
+    "returns_duplicates": 30,
+    "marketing_duplicates": 6,
+    "inventory_duplicates": 15
+  },
+  "tables": {
+    "Customers": {
+      "row_count_clean": 5000,
+      "row_count_raw": 5060,
+      "columns": [
+        {
+          "name": "customer_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "CUST-00001",
+          "description": "Unique customer identifier (CUST-00001..CUST-05000)"
+        },
+        {
+          "name": "first_name",
+          "data_type": "VARCHAR(50)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Daniel",
+          "description": "Synthetic customer first name"
+        },
+        {
+          "name": "last_name",
+          "data_type": "VARCHAR(50)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Miller",
+          "description": "Synthetic customer last name"
+        },
+        {
+          "name": "full_name",
+          "data_type": "VARCHAR(100)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Daniel Miller",
+          "description": "Combined first and last name"
+        },
+        {
+          "name": "email",
+          "data_type": "VARCHAR(120)",
+          "key": "UNIQUE",
+          "nullable": "Yes (Raw)",
+          "example": "daniel.miller1@example.com",
+          "description": "Synthetic email using RFC 2606 @example.* reserved domains"
+        },
+        {
+          "name": "phone",
+          "data_type": "VARCHAR(30)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "+91-555-748-5150",
+          "description": "Synthetic international phone number (555 block)"
+        },
+        {
+          "name": "gender",
+          "data_type": "VARCHAR(25)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "Male",
+          "description": "Self-reported gender category"
+        },
+        {
+          "name": "date_of_birth",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "1973-12-24",
+          "description": "Synthetic date of birth (ages 18-76)"
+        },
+        {
+          "name": "age_group",
+          "data_type": "VARCHAR(10)",
+          "key": "None",
+          "nullable": "No",
+          "example": "45-54",
+          "description": "Demographic age bracket derived from date_of_birth"
+        },
+        {
+          "name": "country_code",
+          "data_type": "CHAR(2)",
+          "key": "FK -> Countries",
+          "nullable": "No",
+          "example": "IN",
+          "description": "Customer primary country"
+        },
+        {
+          "name": "city",
+          "data_type": "VARCHAR(60)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "Bengaluru",
+          "description": "Customer city matching country"
+        },
+        {
+          "name": "postal_code",
+          "data_type": "VARCHAR(20)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "775518",
+          "description": "Synthetic country-formatted postal code"
+        },
+        {
+          "name": "signup_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-10-09",
+          "description": "Account creation date (always <= first order_date)"
+        },
+        {
+          "name": "acquisition_channel",
+          "data_type": "VARCHAR(30)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Direct",
+          "description": "Marketing channel that acquired the customer"
+        },
+        {
+          "name": "customer_segment",
+          "data_type": "VARCHAR(20)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Prospect",
+          "description": "RFM-derived behavioral segment (VIP, Regular, At-Risk, New, etc.)"
+        },
+        {
+          "name": "loyalty_tier",
+          "data_type": "VARCHAR(15)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Bronze",
+          "description": "Spend/frequency loyalty tier (Bronze, Silver, Gold, Platinum)"
+        },
+        {
+          "name": "marketing_opt_in",
+          "data_type": "VARCHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Yes",
+          "description": "Email/SMS marketing consent flag (Yes/No)"
+        },
+        {
+          "name": "is_active",
+          "data_type": "VARCHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Yes",
+          "description": "Active account flag based on recent ordering activity"
+        }
+      ]
+    },
+    "Products": {
+      "row_count_clean": 500,
+      "row_count_raw": 508,
+      "columns": [
+        {
+          "name": "product_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "PROD-0001",
+          "description": "Unique product identifier (PROD-0001..PROD-0500)"
+        },
+        {
+          "name": "sku",
+          "data_type": "VARCHAR(25)",
+          "key": "UNIQUE",
+          "nullable": "No",
+          "example": "ELC-AUD-0001",
+          "description": "Stock Keeping Unit code (CAT-SUB-####)"
+        },
+        {
+          "name": "product_name",
+          "data_type": "VARCHAR(120)",
+          "key": "None",
+          "nullable": "No",
+          "example": "SoundPulse Pro Bluetooth Speaker",
+          "description": "Realistic synthetic product title"
+        },
+        {
+          "name": "category",
+          "data_type": "VARCHAR(40)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Electronics",
+          "description": "Primary merchandising category (8 categories)"
+        },
+        {
+          "name": "sub_category",
+          "data_type": "VARCHAR(40)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Audio",
+          "description": "Secondary product sub-category"
+        },
+        {
+          "name": "brand",
+          "data_type": "VARCHAR(40)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "SoundPulse",
+          "description": "Fictional brand name"
+        },
+        {
+          "name": "unit_cost_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "15.18",
+          "description": "Wholesale / COGS cost per unit in USD"
+        },
+        {
+          "name": "unit_price_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "28.99",
+          "description": "Standard retail selling price in USD"
+        },
+        {
+          "name": "gross_margin_pct",
+          "data_type": "DECIMAL(5,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "47.64",
+          "description": "(unit_price - unit_cost) / unit_price * 100"
+        },
+        {
+          "name": "weight_kg",
+          "data_type": "DECIMAL(6,2)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "1.69",
+          "description": "Packaged shipping weight in kilograms"
+        },
+        {
+          "name": "rating_avg",
+          "data_type": "DECIMAL(3,1)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "4.9",
+          "description": "Average customer review score (2.8 - 4.9)"
+        },
+        {
+          "name": "review_count",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "614",
+          "description": "Total number of customer reviews"
+        },
+        {
+          "name": "launch_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-12-07",
+          "description": "Product catalog launch date (<= first order_date)"
+        },
+        {
+          "name": "is_discontinued",
+          "data_type": "VARCHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "No",
+          "description": "Whether SKU is discontinued (Yes/No)"
+        },
+        {
+          "name": "supplier_name",
+          "data_type": "VARCHAR(80)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Taipei Nova Components",
+          "description": "Fictional upstream supplier company name"
+        }
+      ]
+    },
+    "Orders": {
+      "row_count_clean": 20000,
+      "row_count_raw": 20120,
+      "columns": [
+        {
+          "name": "order_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "ORD-000001",
+          "description": "Unique order header ID (ORD-000001..ORD-020000)"
+        },
+        {
+          "name": "customer_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Customers",
+          "nullable": "No",
+          "example": "CUST-03290",
+          "description": "Purchasing customer ID"
+        },
+        {
+          "name": "order_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-01-01",
+          "description": "Order placement date (2024-01-01 to 2025-12-31)"
+        },
+        {
+          "name": "order_timestamp",
+          "data_type": "DATETIME",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-01-01 20:55:24",
+          "description": "Exact synthetic order placement timestamp"
+        },
+        {
+          "name": "ship_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "Yes",
+          "example": "2024-01-03",
+          "description": "Shipment dispatch date (NULL if Cancelled/Processing)"
+        },
+        {
+          "name": "delivery_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "Yes",
+          "example": "2024-01-08",
+          "description": "Delivery date (NULL if Cancelled/Processing/Shipped)"
+        },
+        {
+          "name": "country_code",
+          "data_type": "CHAR(2)",
+          "key": "FK -> Countries",
+          "nullable": "No",
+          "example": "CA",
+          "description": "Shipping destination country"
+        },
+        {
+          "name": "shipping_city",
+          "data_type": "VARCHAR(60)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "Ottawa",
+          "description": "Shipping destination city"
+        },
+        {
+          "name": "sales_channel",
+          "data_type": "VARCHAR(25)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "iOS App",
+          "description": "Ordering platform (Web Desktop, Mobile Web, iOS, Android, Marketplace)"
+        },
+        {
+          "name": "campaign_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Marketing",
+          "nullable": "Yes",
+          "example": "CMP-0006",
+          "description": "Attributed marketing campaign (NULL = organic/direct)"
+        },
+        {
+          "name": "promo_code",
+          "data_type": "VARCHAR(20)",
+          "key": "None",
+          "nullable": "Yes",
+          "example": "SAVE5",
+          "description": "Applied promotional discount code"
+        },
+        {
+          "name": "order_status",
+          "data_type": "VARCHAR(25)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Delivered",
+          "description": "Delivered, Shipped, Processing, Cancelled, Returned, Partially Returned"
+        },
+        {
+          "name": "cancellation_reason",
+          "data_type": "VARCHAR(40)",
+          "key": "None",
+          "nullable": "Yes",
+          "example": "Payment Issue",
+          "description": "Reason populated only when order_status = Cancelled"
+        },
+        {
+          "name": "item_count",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "2",
+          "description": "Total units ordered = SUM(Order_Items.quantity)"
+        },
+        {
+          "name": "gross_subtotal_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "120.0",
+          "description": "Pre-discount merchandise total = SUM(gross_line_amount_usd)"
+        },
+        {
+          "name": "discount_amount_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "0.0",
+          "description": "Total line discounts = SUM(Order_Items.discount_amount_usd)"
+        },
+        {
+          "name": "net_subtotal_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "120.0",
+          "description": "Post-discount merchandise subtotal = gross_subtotal - discount"
+        },
+        {
+          "name": "shipping_fee_usd",
+          "data_type": "DECIMAL(8,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "0.0",
+          "description": "Shipping charge (0 when above free threshold or FREESHIP)"
+        },
+        {
+          "name": "tax_amount_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "15.6",
+          "description": "VAT/sales tax = ROUND(net_subtotal * vat_tax_rate, 2)"
+        },
+        {
+          "name": "order_total_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "135.6",
+          "description": "Grand total billed = net_subtotal + shipping + tax"
+        },
+        {
+          "name": "cogs_total_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "64.76",
+          "description": "Total cost of goods sold = SUM(Order_Items.line_cost_usd)"
+        },
+        {
+          "name": "gross_profit_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "55.24",
+          "description": "Merchandise gross profit = net_subtotal - cogs_total"
+        },
+        {
+          "name": "warehouse_code",
+          "data_type": "VARCHAR(10)",
+          "key": "None",
+          "nullable": "No",
+          "example": "WH-NA",
+          "description": "Fulfillment warehouse fulfilling this order"
+        }
+      ]
+    },
+    "Order_Items": {
+      "row_count_clean": 50684,
+      "row_count_raw": 50834,
+      "columns": [
+        {
+          "name": "order_item_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "OI-0000001",
+          "description": "Unique line-item ID (OI-0000001..OI-005xxxx)"
+        },
+        {
+          "name": "order_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Orders",
+          "nullable": "No",
+          "example": "ORD-000001",
+          "description": "Parent order ID"
+        },
+        {
+          "name": "product_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Products",
+          "nullable": "No",
+          "example": "PROD-0241",
+          "description": "Purchased product ID"
+        },
+        {
+          "name": "quantity",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "2",
+          "description": "Units ordered for this line item (1-4)"
+        },
+        {
+          "name": "unit_price_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "60.0",
+          "description": "Unit selling price matching Products.unit_price_usd"
+        },
+        {
+          "name": "unit_cost_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "32.38",
+          "description": "Unit cost matching Products.unit_cost_usd"
+        },
+        {
+          "name": "discount_pct",
+          "data_type": "DECIMAL(4,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "0.0",
+          "description": "Applied discount fraction (0.00 to 0.20)"
+        },
+        {
+          "name": "gross_line_amount_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "120.0",
+          "description": "quantity * unit_price_usd"
+        },
+        {
+          "name": "discount_amount_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "0.0",
+          "description": "ROUND(gross_line_amount_usd * discount_pct, 2)"
+        },
+        {
+          "name": "line_total_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "120.0",
+          "description": "Net line revenue = gross_line_amount - discount_amount"
+        },
+        {
+          "name": "line_cost_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "64.76",
+          "description": "Line COGS = quantity * unit_cost_usd"
+        },
+        {
+          "name": "line_profit_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "55.24",
+          "description": "Line gross profit = line_total - line_cost"
+        },
+        {
+          "name": "is_returned",
+          "data_type": "VARCHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "No",
+          "description": "Yes if item appears in Returns table, else No"
+        }
+      ]
+    },
+    "Payments": {
+      "row_count_clean": 20000,
+      "row_count_raw": 20080,
+      "columns": [
+        {
+          "name": "payment_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "PAY-000001",
+          "description": "Unique payment transaction ID (PAY-000001..PAY-020000)"
+        },
+        {
+          "name": "order_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Orders",
+          "nullable": "No",
+          "example": "ORD-000001",
+          "description": "1:1 reference to Orders.order_id"
+        },
+        {
+          "name": "customer_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Customers",
+          "nullable": "No",
+          "example": "CUST-03290",
+          "description": "Customer ID"
+        },
+        {
+          "name": "payment_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-01-01",
+          "description": "Payment authorization/settlement date"
+        },
+        {
+          "name": "payment_method",
+          "data_type": "VARCHAR(35)",
+          "key": "None",
+          "nullable": "No",
+          "example": "PayPal",
+          "description": "Visa, Mastercard, PayPal, Apple Pay, Google Pay, Debit, Klarna, Bank"
+        },
+        {
+          "name": "card_brand",
+          "data_type": "VARCHAR(20)",
+          "key": "None",
+          "nullable": "Yes",
+          "example": "Visa",
+          "description": "Card network brand (NULL for non-card methods)"
+        },
+        {
+          "name": "payment_status",
+          "data_type": "VARCHAR(25)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Paid",
+          "description": "Paid, Partially Refunded, Refunded, Voided"
+        },
+        {
+          "name": "currency_code",
+          "data_type": "CHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "CAD",
+          "description": "Customer local currency code (amounts normalized in USD)"
+        },
+        {
+          "name": "order_total_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "135.6",
+          "description": "Order total matching Orders.order_total_usd"
+        },
+        {
+          "name": "amount_charged_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "135.6",
+          "description": "Captured payment (0.00 if Voided, else order_total_usd)"
+        },
+        {
+          "name": "refund_amount_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "0.0",
+          "description": "Total refunded amount in USD"
+        },
+        {
+          "name": "net_collected_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "135.6",
+          "description": "amount_charged_usd - refund_amount_usd"
+        },
+        {
+          "name": "processing_fee_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "5.1",
+          "description": "Gateway processing fee in USD"
+        },
+        {
+          "name": "installments",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "1",
+          "description": "Number of payment installments (4 for Klarna BNPL, else 1)"
+        },
+        {
+          "name": "transaction_ref",
+          "data_type": "VARCHAR(25)",
+          "key": "UNIQUE",
+          "nullable": "Yes (Raw)",
+          "example": "TXN-EF15F0BD00",
+          "description": "Synthetic payment gateway reference code"
+        }
+      ]
+    },
+    "Returns": {
+      "row_count_clean": 2888,
+      "row_count_raw": 2918,
+      "columns": [
+        {
+          "name": "return_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "RET-00001",
+          "description": "Unique return authorization ID"
+        },
+        {
+          "name": "order_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Orders",
+          "nullable": "No",
+          "example": "ORD-000004",
+          "description": "Parent order ID"
+        },
+        {
+          "name": "order_item_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Order_Items",
+          "nullable": "No",
+          "example": "OI-0000005",
+          "description": "Returned line item ID (unique in Cleaned)"
+        },
+        {
+          "name": "customer_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Customers",
+          "nullable": "No",
+          "example": "CUST-04012",
+          "description": "Customer requesting return"
+        },
+        {
+          "name": "product_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Products",
+          "nullable": "No",
+          "example": "PROD-0252",
+          "description": "Returned product ID"
+        },
+        {
+          "name": "return_request_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-02-04",
+          "description": "Date customer initiated return"
+        },
+        {
+          "name": "return_completed_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "Yes",
+          "example": "2024-02-06",
+          "description": "Date return processed/refunded (NULL if still In Transit/Approved)"
+        },
+        {
+          "name": "quantity_returned",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "4",
+          "description": "Units returned for this line item"
+        },
+        {
+          "name": "return_reason",
+          "data_type": "VARCHAR(40)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Item Not as Described",
+          "description": "Categorized return reason"
+        },
+        {
+          "name": "item_condition",
+          "data_type": "VARCHAR(25)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "Used",
+          "description": "Inspection condition (Unopened/New, Opened - Like New, Used, Damaged)"
+        },
+        {
+          "name": "restockable",
+          "data_type": "VARCHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "No",
+          "description": "Whether item can return to sellable inventory (Yes/No)"
+        },
+        {
+          "name": "return_status",
+          "data_type": "VARCHAR(15)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Completed",
+          "description": "Completed, Approved, or In Transit"
+        },
+        {
+          "name": "refund_subtotal_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "595.96",
+          "description": "Returned merchandise net subtotal in USD"
+        },
+        {
+          "name": "refund_tax_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "47.68",
+          "description": "Refunded VAT/sales tax in USD"
+        },
+        {
+          "name": "refund_amount_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "643.64",
+          "description": "Total refund = refund_subtotal_usd + refund_tax_usd"
+        },
+        {
+          "name": "refund_method",
+          "data_type": "VARCHAR(30)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Original Payment Method",
+          "description": "Original Payment Method or Store Credit"
+        },
+        {
+          "name": "customer_comment",
+          "data_type": "VARCHAR(255)",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "Missing an accessory that I thought was included.",
+          "description": "Synthetic free-text feedback ideal for LLM sentiment/topic analysis"
+        }
+      ]
+    },
+    "Marketing": {
+      "row_count_clean": 240,
+      "row_count_raw": 246,
+      "columns": [
+        {
+          "name": "campaign_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "CMP-0001",
+          "description": "Unique advertising campaign ID (CMP-0001..CMP-0240)"
+        },
+        {
+          "name": "campaign_name",
+          "data_type": "VARCHAR(120)",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024 New Year Reset - Paid Social - Meta (JP)",
+          "description": "Descriptive campaign name including year, theme, channel"
+        },
+        {
+          "name": "channel",
+          "data_type": "VARCHAR(30)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Paid Social - Meta",
+          "description": "Advertising platform/channel"
+        },
+        {
+          "name": "target_region",
+          "data_type": "VARCHAR(30)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Asia-Pacific",
+          "description": "Targeted geographic region"
+        },
+        {
+          "name": "target_country_code",
+          "data_type": "CHAR(2)",
+          "key": "FK -> Countries",
+          "nullable": "Yes",
+          "example": "JP",
+          "description": "Specific target country (NULL for Global campaigns)"
+        },
+        {
+          "name": "start_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-01-07",
+          "description": "Campaign start date"
+        },
+        {
+          "name": "end_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2024-01-22",
+          "description": "Campaign end date"
+        },
+        {
+          "name": "budget_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "4770.98",
+          "description": "Planned campaign budget in USD"
+        },
+        {
+          "name": "spend_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "4214.78",
+          "description": "Actual advertising spend in USD"
+        },
+        {
+          "name": "impressions",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "445428",
+          "description": "Total ad impressions served"
+        },
+        {
+          "name": "clicks",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "7130",
+          "description": "Total ad clicks generated"
+        },
+        {
+          "name": "conversions",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "198",
+          "description": "Platform-reported conversions"
+        },
+        {
+          "name": "attributed_revenue_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "14407.61",
+          "description": "Marketing-attributed revenue in USD"
+        },
+        {
+          "name": "ctr_pct",
+          "data_type": "DECIMAL(5,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "1.6",
+          "description": "Click-Through Rate = clicks / impressions * 100"
+        },
+        {
+          "name": "cpc_usd",
+          "data_type": "DECIMAL(8,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "0.59",
+          "description": "Cost Per Click = spend_usd / clicks"
+        },
+        {
+          "name": "cpa_usd",
+          "data_type": "DECIMAL(8,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "21.29",
+          "description": "Cost Per Acquisition = spend_usd / conversions"
+        },
+        {
+          "name": "roas",
+          "data_type": "DECIMAL(6,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "3.42",
+          "description": "Return on Ad Spend = attributed_revenue_usd / spend_usd"
+        },
+        {
+          "name": "campaign_status",
+          "data_type": "VARCHAR(15)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Completed",
+          "description": "Completed or Active"
+        }
+      ]
+    },
+    "Inventory": {
+      "row_count_clean": 1500,
+      "row_count_raw": 1515,
+      "columns": [
+        {
+          "name": "inventory_id",
+          "data_type": "VARCHAR(12)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "INV-00001",
+          "description": "Unique inventory snapshot record ID"
+        },
+        {
+          "name": "product_id",
+          "data_type": "VARCHAR(12)",
+          "key": "FK -> Products",
+          "nullable": "No",
+          "example": "PROD-0001",
+          "description": "Product identifier"
+        },
+        {
+          "name": "warehouse_code",
+          "data_type": "VARCHAR(10)",
+          "key": "None",
+          "nullable": "No",
+          "example": "WH-NA",
+          "description": "Fulfillment center code (WH-NA, WH-EU, WH-APAC)"
+        },
+        {
+          "name": "warehouse_city",
+          "data_type": "VARCHAR(40)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Newark, US",
+          "description": "City and country of warehouse"
+        },
+        {
+          "name": "warehouse_region",
+          "data_type": "VARCHAR(30)",
+          "key": "None",
+          "nullable": "No",
+          "example": "North America",
+          "description": "Region served by warehouse"
+        },
+        {
+          "name": "stock_on_hand",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "62",
+          "description": "Total physical units currently in warehouse"
+        },
+        {
+          "name": "stock_reserved",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "4",
+          "description": "Units allocated to open/processing orders"
+        },
+        {
+          "name": "stock_available",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "58",
+          "description": "Sellable units (stock_on_hand - stock_reserved)"
+        },
+        {
+          "name": "safety_stock",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "13",
+          "description": "Minimum buffer stock threshold"
+        },
+        {
+          "name": "reorder_level",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "19",
+          "description": "Trigger level to issue a purchase order"
+        },
+        {
+          "name": "reorder_quantity",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "100",
+          "description": "Standard replenishment batch size"
+        },
+        {
+          "name": "lead_time_days",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "17",
+          "description": "Supplier replenishment lead time in days"
+        },
+        {
+          "name": "unit_cost_usd",
+          "data_type": "DECIMAL(10,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "15.18",
+          "description": "Unit valuation cost matching Products.unit_cost_usd"
+        },
+        {
+          "name": "inventory_value_usd",
+          "data_type": "DECIMAL(12,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "941.16",
+          "description": "Total stock value (stock_on_hand * unit_cost_usd)"
+        },
+        {
+          "name": "last_restock_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "Yes (Raw)",
+          "example": "2025-12-13",
+          "description": "Date of most recent stock receipt"
+        },
+        {
+          "name": "next_restock_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "Yes",
+          "example": "2026-01-09",
+          "description": "Expected replenishment date (for low/out-of-stock SKUs)"
+        },
+        {
+          "name": "stock_status",
+          "data_type": "VARCHAR(20)",
+          "key": "None",
+          "nullable": "No",
+          "example": "In Stock",
+          "description": "In Stock, Low Stock, Out of Stock, Overstock, Discontinued"
+        },
+        {
+          "name": "snapshot_date",
+          "data_type": "DATE",
+          "key": "None",
+          "nullable": "No",
+          "example": "2025-12-31",
+          "description": "Inventory snapshot as-of date (2025-12-31)"
+        }
+      ]
+    },
+    "Countries": {
+      "row_count_clean": 25,
+      "row_count_raw": 25,
+      "columns": [
+        {
+          "name": "country_code",
+          "data_type": "CHAR(2)",
+          "key": "PK",
+          "nullable": "No",
+          "example": "US",
+          "description": "ISO 3166-1 alpha-2 country code"
+        },
+        {
+          "name": "country_name",
+          "data_type": "VARCHAR(60)",
+          "key": "None",
+          "nullable": "No",
+          "example": "United States",
+          "description": "Full English country name"
+        },
+        {
+          "name": "region",
+          "data_type": "VARCHAR(30)",
+          "key": "None",
+          "nullable": "No",
+          "example": "North America",
+          "description": "Broad geographic region (North America, Europe, Asia-Pacific, etc.)"
+        },
+        {
+          "name": "sub_region",
+          "data_type": "VARCHAR(40)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Northern America",
+          "description": "Geographic sub-region"
+        },
+        {
+          "name": "currency_code",
+          "data_type": "CHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "USD",
+          "description": "ISO 4217 local currency code"
+        },
+        {
+          "name": "vat_tax_rate",
+          "data_type": "DECIMAL(5,3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "0.08",
+          "description": "Applied sales tax / VAT rate used to calculate order tax"
+        },
+        {
+          "name": "shipping_zone",
+          "data_type": "VARCHAR(10)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Zone 1",
+          "description": "Fulfillment shipping zone tier (Zone 1-4)"
+        },
+        {
+          "name": "base_shipping_fee_usd",
+          "data_type": "DECIMAL(8,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "5.99",
+          "description": "Standard shipping fee in USD below free-shipping threshold"
+        },
+        {
+          "name": "avg_delivery_days",
+          "data_type": "INT",
+          "key": "None",
+          "nullable": "No",
+          "example": "3",
+          "description": "Average transit time in calendar days"
+        },
+        {
+          "name": "primary_warehouse",
+          "data_type": "VARCHAR(10)",
+          "key": "None",
+          "nullable": "No",
+          "example": "WH-NA",
+          "description": "Default fulfillment center code (WH-NA, WH-EU, WH-APAC)"
+        },
+        {
+          "name": "market_tier",
+          "data_type": "VARCHAR(10)",
+          "key": "None",
+          "nullable": "No",
+          "example": "Tier 1",
+          "description": "Commercial market tier (Tier 1-3)"
+        },
+        {
+          "name": "free_shipping_threshold_usd",
+          "data_type": "DECIMAL(8,2)",
+          "key": "None",
+          "nullable": "No",
+          "example": "75.0",
+          "description": "Minimum net subtotal in USD for free standard shipping"
+        },
+        {
+          "name": "is_eu_member",
+          "data_type": "VARCHAR(3)",
+          "key": "None",
+          "nullable": "No",
+          "example": "No",
+          "description": "European Union membership flag (Yes/No)"
+        }
+      ]
+    }
+  }
+}

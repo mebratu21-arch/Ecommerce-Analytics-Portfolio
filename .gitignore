@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Secrets & environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Office / Excel temp lock files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Redundant staging copy (canonical copy lives in Ecommerce-Analytics-Portfolio/01_Dataset/)
+# Run `python generate_dataset.py` and `python clean_and_export_excel.py` to regenerate locally.
+/data/
+
+# Large external raw dataset (download manually from UCI Machine Learning Repository)
+uci_online_retail_ii/data/raw/
+uci_online_retail_ii/outputs_uci/

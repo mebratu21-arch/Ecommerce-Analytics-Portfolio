@@ -1,0 +1,501 @@
+product_id,sku,product_name,category,sub_category,brand,unit_cost_usd,unit_price_usd,gross_margin_pct,weight_kg,rating_avg,review_count,launch_date,is_discontinued,supplier_name
+PROD-0001,ELC-AUD-0001,SoundPulse Pro Bluetooth Speaker,Electronics,Audio,SoundPulse,15.18,28.99,47.64,1.69,4.9,614,2024-12-07,No,Taipei Nova Components
+PROD-0002,ELC-WEA-0002,ChronoByte Smart Smartwatch,Electronics,Wearables,ChronoByte,65.97,97.99,32.68,3.8,4.4,190,2022-01-31,No,Taipei Nova Components
+PROD-0003,ELC-ACC-0003,ChargeHub Noise-Canceling USB-C Hub,Electronics,Accessories,ChargeHub,27.31,49.99,45.37,1.57,4.7,154,2025-06-09,No,Shenzhen Apex Electronics Co.
+PROD-0004,ELC-PER-0004,LumaTech Compact 4K Webcam,Electronics,Peripherals,LumaTech,418.21,725.49,42.35,0.51,4.4,251,2020-03-29,No,Shenzhen Apex Electronics Co.
+PROD-0005,ELC-SMA-0005,LumaTech Studio Video Doorbell,Electronics,Smart Home,LumaTech,85.82,140.99,39.13,0.9,4.5,114,2020-10-29,No,Shenzhen Apex Electronics Co.
+PROD-0006,ELC-AUD-0006,SoundPulse Noise-Canceling Bluetooth Speaker,Electronics,Audio,SoundPulse,29.23,52.99,44.84,1.08,4.9,62,2025-06-05,No,Shenzhen Apex Electronics Co.
+PROD-0007,ELC-WEA-0007,ChronoByte USB-C Smartwatch,Electronics,Wearables,ChronoByte,27.98,46.0,39.17,0.22,4.8,178,2023-09-07,No,Taipei Nova Components
+PROD-0008,ELC-ACC-0008,LumaTech Studio USB-C Hub,Electronics,Accessories,LumaTech,416.52,755.99,44.9,0.71,4.8,109,2021-11-01,No,Taipei Nova Components
+PROD-0009,ELC-PER-0009,LumaTech USB-C Laptop Stand,Electronics,Peripherals,LumaTech,233.35,381.99,38.91,0.75,4.4,43,2020-12-08,No,Taipei Nova Components
+PROD-0010,ELC-SMA-0010,BrightNest USB-C LED Strip Kit,Electronics,Smart Home,BrightNest,16.17,24.99,35.29,2.66,4.1,40,2022-08-01,No,Taipei Nova Components
+PROD-0011,ELC-AUD-0011,VoltCore USB-C Soundbar,Electronics,Audio,VoltCore,56.33,95.99,41.32,1.14,4.8,681,2022-11-06,No,Taipei Nova Components
+PROD-0012,ELC-WEA-0012,ChronoByte Compact Fitness Tracker,Electronics,Wearables,ChronoByte,83.38,122.99,32.21,2.69,4.2,70,2024-04-26,No,Shenzhen Apex Electronics Co.
+PROD-0013,ELC-ACC-0013,VoltCore Precision Braided Cable,Electronics,Accessories,VoltCore,70.26,118.99,40.95,1.68,4.2,62,2022-12-27,No,Shenzhen Apex Electronics Co.
+PROD-0014,ELC-PER-0014,LumaTech Foldable 4K Webcam,Electronics,Peripherals,Generic / Unbranded,160.42,269.49,40.47,2.35,4.0,268,2025-01-15,No,Shenzhen Apex Electronics Co.
+PROD-0015,ELC-SMA-0015,NovaSense Noise-Canceling Video Doorbell,Electronics,Smart Home,NovaSense,61.07,101.0,39.53,2.6,4.8,348,2022-09-30,No,Shenzhen Apex Electronics Co.
+PROD-0016,ELC-AUD-0016,SoundPulse Foldable Microphone,Electronics,Audio,SoundPulse,263.33,422.99,37.75,0.82,4.5,35,2020-04-09,No,Taipei Nova Components
+PROD-0017,ELC-WEA-0017,PulseEdge Precision Smart Ring,Electronics,Wearables,PulseEdge,43.05,65.99,34.76,1.16,4.9,552,2021-12-27,No,Shenzhen Apex Electronics Co.
+PROD-0018,ELC-ACC-0018,LumaTech Wireless GaN Charger 65W,Electronics,Accessories,LumaTech,21.78,37.99,42.67,2.71,4.7,15,2022-10-08,No,Shenzhen Apex Electronics Co.
+PROD-0019,ELC-PER-0019,PixelCraft Studio Ergonomic Mouse,Electronics,Peripherals,PixelCraft,65.76,106.49,38.25,2.93,4.3,533,2024-07-06,No,Taipei Nova Components
+PROD-0020,ELC-SMA-0020,BrightNest Noise-Canceling LED Strip Kit,Electronics,Smart Home,Generic / Unbranded,16.27,25.99,37.4,0.41,4.7,284,2023-07-28,No,Shenzhen Apex Electronics Co.
+PROD-0021,ELC-AUD-0021,AcousticPro Precision Microphone,Electronics,Audio,AcousticPro,340.2,575.99,40.94,3.99,3.7,946,2020-09-29,No,Pacific Micro Assembly
+PROD-0022,ELC-WEA-0022,AuraFit Noise-Canceling Fitness Tracker,Electronics,Wearables,AuraFit,358.66,669.99,46.47,0.89,4.9,187,2024-06-05,No,Shenzhen Apex Electronics Co.
+PROD-0023,ELC-ACC-0023,VoltCore Ultra GaN Charger 65W,Electronics,Accessories,VoltCore,26.99,47.99,43.76,3.91,4.3,15,2022-12-09,No,Pacific Micro Assembly
+PROD-0024,ELC-PER-0024,LumaTech Precision Ergonomic Mouse,Electronics,Peripherals,LumaTech,247.52,433.0,42.84,1.0,4.0,57,2021-10-12,No,Pacific Micro Assembly
+PROD-0025,ELC-SMA-0025,NovaSense Studio LED Strip Kit,Electronics,Smart Home,NovaSense,88.39,141.0,37.31,2.58,4.5,14,2021-02-27,No,Pacific Micro Assembly
+PROD-0026,ELC-AUD-0026,AcousticPro Precision Bluetooth Speaker,Electronics,Audio,AcousticPro,17.31,26.0,33.42,4.09,4.0,63,2021-04-30,No,Taipei Nova Components
+PROD-0027,ELC-WEA-0027,AuraFit Smart GPS Watch,Electronics,Wearables,AuraFit,102.14,155.99,34.52,3.59,4.7,102,2021-01-15,No,Pacific Micro Assembly
+PROD-0028,ELC-ACC-0028,LumaTech USB-C Power Bank 20000mAh,Electronics,Accessories,LumaTech,117.9,181.49,35.04,1.01,4.5,84,2022-04-07,No,Taipei Nova Components
+PROD-0029,ELC-PER-0029,LumaTech Ultra 4K Webcam,Electronics,Peripherals,Generic / Unbranded,42.14,62.99,33.1,0.7,3.8,46,2024-10-31,No,Pacific Micro Assembly
+PROD-0030,ELC-SMA-0030,NovaSense Foldable Smart Plug Pack,Electronics,Smart Home,NovaSense,225.04,420.0,46.42,4.01,4.1,213,2023-05-29,No,Pacific Micro Assembly
+PROD-0031,ELC-AUD-0031,VoltCore Noise-Canceling Soundbar,Electronics,Audio,VoltCore,41.75,75.49,44.69,2.36,3.9,46,2022-05-04,No,Shenzhen Apex Electronics Co.
+PROD-0032,ELC-WEA-0032,ChronoByte Pro Sport Band,Electronics,Wearables,ChronoByte,58.51,93.99,37.75,1.23,4.3,77,2023-01-31,No,Shenzhen Apex Electronics Co.
+PROD-0033,ELC-ACC-0033,VoltCore USB-C Braided Cable,Electronics,Accessories,VoltCore,181.41,274.0,33.79,3.16,4.9,22,2023-05-11,No,Pacific Micro Assembly
+PROD-0034,ELC-PER-0034,LumaTech Wireless Ergonomic Mouse,Electronics,Peripherals,LumaTech,305.1,553.49,44.88,2.87,3.8,66,2023-08-27,No,Taipei Nova Components
+PROD-0035,ELC-SMA-0035,BrightNest USB-C LED Strip Kit v2,Electronics,Smart Home,BrightNest,55.95,90.99,38.51,0.88,4.1,281,2020-10-29,No,Taipei Nova Components
+PROD-0036,ELC-AUD-0036,AcousticPro Smart Headphones,Electronics,Audio,AcousticPro,78.96,150.99,47.71,1.73,4.1,15,2024-12-04,No,Taipei Nova Components
+PROD-0037,ELC-WEA-0037,AuraFit Ultra GPS Watch,Electronics,Wearables,AuraFit,400.41,628.99,36.34,2.3,3.8,21,2022-02-27,No,Pacific Micro Assembly
+PROD-0038,ELC-ACC-0038,LumaTech Studio Wireless Pad,Electronics,Accessories,LumaTech,49.26,77.0,36.03,0.45,4.7,45,2020-04-03,No,Taipei Nova Components
+PROD-0039,ELC-PER-0039,KeyForge Compact Mechanical Keyboard,Electronics,Peripherals,KeyForge,217.76,351.99,38.13,4.43,4.5,314,2023-01-29,No,Taipei Nova Components
+PROD-0040,ELC-SMA-0040,NovaSense Smart Wi-Fi Camera,Electronics,Smart Home,NovaSense,131.13,244.99,46.48,1.26,3.7,66,2024-01-21,No,Taipei Nova Components
+PROD-0041,ELC-AUD-0041,SoundPulse Noise-Canceling Soundbar,Electronics,Audio,SoundPulse,43.58,64.49,32.42,4.07,4.2,20,2022-03-03,No,Shenzhen Apex Electronics Co.
+PROD-0042,ELC-WEA-0042,PulseEdge Foldable Smartwatch,Electronics,Wearables,PulseEdge,54.66,84.49,35.31,4.19,4.1,95,2023-05-25,No,Shenzhen Apex Electronics Co.
+PROD-0043,ELC-ACC-0043,VoltCore Foldable USB-C Hub,Electronics,Accessories,VoltCore,60.8,98.99,38.58,3.12,4.7,869,2022-05-06,No,Taipei Nova Components
+PROD-0044,ELC-PER-0044,PixelCraft Smart Laptop Stand,Electronics,Peripherals,PixelCraft,487.56,779.99,37.49,0.18,4.4,267,2021-03-26,No,Taipei Nova Components
+PROD-0045,ELC-SMA-0045,BrightNest Pro Wi-Fi Camera,Electronics,Smart Home,BrightNest,112.44,172.49,34.81,1.84,4.4,31,2020-08-28,No,Taipei Nova Components
+PROD-0046,ELC-AUD-0046,AcousticPro Foldable Bluetooth Speaker,Electronics,Audio,AcousticPro,16.72,27.49,39.18,2.02,4.3,351,2020-11-24,No,Shenzhen Apex Electronics Co.
+PROD-0047,ELC-WEA-0047,AuraFit Foldable Smartwatch,Electronics,Wearables,AuraFit,20.39,29.99,32.01,1.62,4.3,517,2021-08-23,No,Shenzhen Apex Electronics Co.
+PROD-0048,ELC-ACC-0048,ChargeHub Precision Braided Cable,Electronics,Accessories,ChargeHub,277.11,429.99,35.55,2.0,4.2,158,2022-07-08,No,Pacific Micro Assembly
+PROD-0049,ELC-PER-0049,KeyForge Studio 4K Webcam,Electronics,Peripherals,KeyForge,320.27,507.49,36.89,4.22,4.5,469,2025-01-21,No,Pacific Micro Assembly
+PROD-0050,ELC-SMA-0050,BrightNest Compact LED Strip Kit,Electronics,Smart Home,BrightNest,198.99,376.0,47.08,3.33,4.4,156,2020-11-01,No,Shenzhen Apex Electronics Co.
+PROD-0051,ELC-AUD-0051,AcousticPro Precision Earbuds,Electronics,Audio,AcousticPro,170.28,320.99,46.95,4.33,4.8,49,2022-11-23,No,Pacific Micro Assembly
+PROD-0052,ELC-WEA-0052,AuraFit Pro Sport Band,Electronics,Wearables,AuraFit,316.01,535.99,41.04,1.24,4.7,17,2022-11-17,No,Taipei Nova Components
+PROD-0053,ELC-ACC-0053,ChargeHub Foldable Braided Cable,Electronics,Accessories,ChargeHub,399.39,640.99,37.69,1.18,4.9,33,2020-05-12,No,Taipei Nova Components
+PROD-0054,ELC-PER-0054,PixelCraft Studio Mechanical Keyboard,Electronics,Peripherals,PixelCraft,147.68,263.0,43.85,2.19,4.2,66,2022-05-04,No,Shenzhen Apex Electronics Co.
+PROD-0055,ELC-SMA-0055,NovaSense USB-C Air Sensor,Electronics,Smart Home,NovaSense,376.58,609.49,38.21,1.39,3.8,68,2020-08-12,No,Shenzhen Apex Electronics Co.
+PROD-0056,ELC-AUD-0056,VoltCore Precision Microphone,Electronics,Audio,VoltCore,156.58,231.99,32.51,4.46,4.2,223,2021-02-23,No,Shenzhen Apex Electronics Co.
+PROD-0057,ELC-WEA-0057,ChronoByte Foldable Smartwatch,Electronics,Wearables,ChronoByte,25.47,38.49,33.83,2.56,3.3,864,2024-01-27,No,Taipei Nova Components
+PROD-0058,ELC-ACC-0058,LumaTech Smart USB-C Hub,Electronics,Accessories,LumaTech,18.34,28.0,34.5,3.01,4.4,207,2022-07-13,No,Taipei Nova Components
+PROD-0059,ELC-PER-0059,PixelCraft Smart Ergonomic Mouse,Electronics,Peripherals,PixelCraft,20.88,33.99,38.57,3.76,4.4,36,2022-04-29,No,Shenzhen Apex Electronics Co.
+PROD-0060,ELC-SMA-0060,NovaSense Foldable Smart Plug Pack v2,Electronics,Smart Home,NovaSense,279.03,512.99,45.61,1.34,4.6,36,2023-05-31,No,Taipei Nova Components
+PROD-0061,ELC-AUD-0061,SoundPulse Precision Microphone,Electronics,Audio,SoundPulse,15.02,25.99,42.21,3.61,3.9,336,2024-03-28,No,Pacific Micro Assembly
+PROD-0062,ELC-WEA-0062,ChronoByte USB-C Smart Ring,Electronics,Wearables,ChronoByte,46.62,70.99,34.33,2.05,4.7,14,2020-05-30,No,Pacific Micro Assembly
+PROD-0063,ELC-ACC-0063,LumaTech Compact Braided Cable,Electronics,Accessories,LumaTech,22.57,41.99,46.25,0.49,4.9,321,2021-11-01,Yes,Shenzhen Apex Electronics Co.
+PROD-0064,ELC-PER-0064,LumaTech Noise-Canceling Mechanical Keyboard,Electronics,Peripherals,LumaTech,55.89,99.99,44.1,3.66,3.3,197,2024-05-05,No,Taipei Nova Components
+PROD-0065,ELC-SMA-0065,BrightNest Precision Wi-Fi Camera,Electronics,Smart Home,BrightNest,20.02,37.49,46.6,2.85,3.7,65,2020-08-20,No,Taipei Nova Components
+PROD-0066,ELC-AUD-0066,SoundPulse Compact Headphones,Electronics,Audio,SoundPulse,16.06,24.49,34.42,4.47,4.2,116,2022-04-10,No,Shenzhen Apex Electronics Co.
+PROD-0067,ELC-WEA-0067,AuraFit Foldable Smartwatch v2,Electronics,Wearables,AuraFit,99.55,175.99,43.43,3.2,4.7,350,2020-09-13,No,Pacific Micro Assembly
+PROD-0068,ELC-ACC-0068,ChargeHub Smart Power Bank 20000mAh,Electronics,Accessories,ChargeHub,25.58,48.99,47.79,0.51,3.6,66,2022-07-04,No,Pacific Micro Assembly
+PROD-0069,ELC-PER-0069,LumaTech Ultra Laptop Stand,Electronics,Peripherals,LumaTech,44.18,74.49,40.69,3.49,3.6,66,2022-12-01,No,Pacific Micro Assembly
+PROD-0070,ELC-SMA-0070,NovaSense USB-C Wi-Fi Camera,Electronics,Smart Home,NovaSense,98.31,180.99,45.68,1.38,4.9,283,2020-10-09,No,Shenzhen Apex Electronics Co.
+PROD-0071,ELC-AUD-0071,VoltCore Wireless Soundbar,Electronics,Audio,VoltCore,65.15,96.99,32.83,4.11,4.1,65,2023-01-11,No,Shenzhen Apex Electronics Co.
+PROD-0072,ELC-WEA-0072,AuraFit Precision Smartwatch,Electronics,Wearables,AuraFit,111.49,167.99,33.63,0.71,4.0,101,2022-11-22,No,Shenzhen Apex Electronics Co.
+PROD-0073,ELC-ACC-0073,VoltCore Noise-Canceling USB-C Hub,Electronics,Accessories,VoltCore,26.3,44.99,41.54,3.46,4.0,66,2025-03-02,No,Taipei Nova Components
+PROD-0074,ELC-PER-0074,KeyForge Pro Monitor Light Bar,Electronics,Peripherals,KeyForge,193.12,325.99,40.76,2.71,4.6,136,2023-10-25,No,Pacific Micro Assembly
+PROD-0075,ELC-SMA-0075,BrightNest Ultra Air Sensor,Electronics,Smart Home,BrightNest,174.96,260.0,32.71,2.45,4.6,499,2020-11-20,No,Shenzhen Apex Electronics Co.
+PROD-0076,ELC-AUD-0076,SoundPulse Smart Bluetooth Speaker,Electronics,Audio,SoundPulse,162.75,279.99,41.87,3.87,4.9,431,2022-12-27,No,Shenzhen Apex Electronics Co.
+PROD-0077,ELC-WEA-0077,AuraFit Noise-Canceling Smart Ring,Electronics,Wearables,AuraFit,187.2,290.99,35.67,3.43,4.6,49,2021-07-05,No,Pacific Micro Assembly
+PROD-0078,ELC-ACC-0078,LumaTech Pro USB-C Hub,Electronics,Accessories,LumaTech,268.86,430.99,37.62,2.85,4.1,685,2021-08-13,No,Shenzhen Apex Electronics Co.
+PROD-0079,ELC-PER-0079,PixelCraft USB-C Monitor Light Bar,Electronics,Peripherals,PixelCraft,243.37,454.49,46.45,2.81,4.9,17,2024-10-14,No,Shenzhen Apex Electronics Co.
+PROD-0080,ELC-SMA-0080,BrightNest USB-C Wi-Fi Camera,Electronics,Smart Home,BrightNest,131.76,236.0,44.17,3.01,4.3,78,2022-01-18,No,Pacific Micro Assembly
+PROD-0081,ELC-AUD-0081,SoundPulse Ultra Bluetooth Speaker,Electronics,Audio,SoundPulse,65.67,123.99,47.04,1.04,4.5,15,2023-01-23,No,Shenzhen Apex Electronics Co.
+PROD-0082,ELC-WEA-0082,ChronoByte Foldable GPS Watch,Electronics,Wearables,ChronoByte,395.32,594.99,33.56,2.13,4.6,618,2022-03-04,No,Pacific Micro Assembly
+PROD-0083,ELC-ACC-0083,LumaTech USB-C Braided Cable,Electronics,Accessories,LumaTech,404.64,638.99,36.68,2.59,4.7,867,2020-07-18,No,Shenzhen Apex Electronics Co.
+PROD-0084,ELC-PER-0084,KeyForge Studio Laptop Stand,Electronics,Peripherals,KeyForge,202.25,310.0,34.76,0.59,3.7,459,2020-02-03,No,Pacific Micro Assembly
+PROD-0085,ELC-SMA-0085,LumaTech Pro Video Doorbell,Electronics,Smart Home,LumaTech,78.4,117.99,33.55,0.52,4.5,790,2022-12-23,No,Pacific Micro Assembly
+PROD-0086,APP-OUT-0086,NordCoast Lightweight Shell Jacket,Apparel & Fashion,Outerwear,NordCoast,6.8,20.99,67.6,0.25,4.6,40,2021-10-02,No,Porto Loom Textiles
+PROD-0087,APP-FOO-0087,StrideLabs All-Season Trail Shoes,Apparel & Fashion,Footwear,StrideLabs,85.06,188.99,54.99,0.86,4.5,40,2023-11-28,No,Hanoi Crest Apparel Ltd.
+PROD-0088,APP-ACT-0088,AuraFit Lightweight Track Pants,Apparel & Fashion,Activewear,AuraFit,44.28,113.99,61.15,0.71,4.3,21,2025-02-23,No,Porto Loom Textiles
+PROD-0089,APP-CAS-0089,CottonCraft Organic Cotton Denim Jacket,Apparel & Fashion,Casual Wear,CottonCraft,70.42,208.99,66.3,0.32,4.3,647,2021-01-06,No,Hanoi Crest Apparel Ltd.
+PROD-0090,APP-BAG-0090,UrbanThread Waterproof Crossbody Sling,Apparel & Fashion,Bags & Packs,UrbanThread,91.39,204.49,55.31,0.49,4.5,716,2021-04-21,No,Porto Loom Textiles
+PROD-0091,APP-OUT-0091,NordCoast Thermal Parka,Apparel & Fashion,Outerwear,NordCoast,36.71,83.49,56.03,0.79,4.3,14,2023-05-13,No,Hanoi Crest Apparel Ltd.
+PROD-0092,APP-FOO-0092,TrailPeak Relaxed Running Sneakers,Apparel & Fashion,Footwear,TrailPeak,26.58,59.99,55.69,0.57,4.6,902,2021-11-02,No,Porto Loom Textiles
+PROD-0093,APP-ACT-0093,FlexForm Lightweight Performance Tee,Apparel & Fashion,Activewear,FlexForm,54.97,142.0,61.29,1.08,4.7,71,2022-07-17,No,Hanoi Crest Apparel Ltd.
+PROD-0094,APP-CAS-0094,UrbanThread Thermal Oxford Shirt,Apparel & Fashion,Casual Wear,UrbanThread,41.31,89.99,54.09,0.43,4.5,22,2020-12-02,No,Porto Loom Textiles
+PROD-0095,APP-BAG-0095,NomadCarry Slim-Fit Crossbody Sling,Apparel & Fashion,Bags & Packs,NomadCarry,50.81,123.99,59.02,0.81,4.2,186,2023-11-18,No,Hanoi Crest Apparel Ltd.
+PROD-0096,APP-OUT-0096,PeakWeave Slim-Fit Trench Coat,Apparel & Fashion,Outerwear,Generic / Unbranded,10.85,28.49,61.92,1.22,4.7,33,2023-12-09,No,Izmir Modern Knitwear
+PROD-0097,APP-FOO-0097,TrailPeak Relaxed Slip-On Loafers,Apparel & Fashion,Footwear,TrailPeak,43.56,102.99,57.7,0.65,4.9,140,2025-01-31,No,Hanoi Crest Apparel Ltd.
+PROD-0098,APP-ACT-0098,FlexForm Lightweight Training Shorts,Apparel & Fashion,Activewear,FlexForm,20.16,60.99,66.95,1.05,4.4,80,2021-05-23,Yes,Porto Loom Textiles
+PROD-0099,APP-CAS-0099,CottonCraft Merino Chino Trousers,Apparel & Fashion,Casual Wear,CottonCraft,7.8,18.49,57.82,0.54,4.9,163,2021-06-22,No,Izmir Modern Knitwear
+PROD-0100,APP-BAG-0100,RidgePack Lightweight Crossbody Sling,Apparel & Fashion,Bags & Packs,RidgePack,32.51,98.99,67.16,0.85,4.9,116,2024-09-06,No,Porto Loom Textiles
+PROD-0101,APP-OUT-0101,PeakWeave All-Season Shell Jacket,Apparel & Fashion,Outerwear,PeakWeave,30.0,73.99,59.45,0.53,4.5,42,2022-01-31,No,Hanoi Crest Apparel Ltd.
+PROD-0102,APP-FOO-0102,UrbanThread Classic Slip-On Loafers,Apparel & Fashion,Footwear,UrbanThread,69.91,161.99,56.84,0.81,3.9,90,2022-05-06,No,Hanoi Crest Apparel Ltd.
+PROD-0103,APP-ACT-0103,FlexForm Merino Performance Tee,Apparel & Fashion,Activewear,FlexForm,50.59,125.49,59.69,0.58,4.7,12,2023-10-05,No,Porto Loom Textiles
+PROD-0104,APP-CAS-0104,Solstice Slim-Fit Chino Trousers,Apparel & Fashion,Casual Wear,Solstice,9.73,28.99,66.44,1.14,4.6,552,2023-06-02,No,Porto Loom Textiles
+PROD-0105,APP-BAG-0105,RidgePack Thermal Crossbody Sling,Apparel & Fashion,Bags & Packs,RidgePack,22.05,49.0,55.0,1.01,4.1,63,2022-10-07,No,Izmir Modern Knitwear
+PROD-0106,APP-OUT-0106,PeakWeave Lightweight Parka,Apparel & Fashion,Outerwear,PeakWeave,38.86,88.99,56.33,0.83,4.7,25,2023-03-15,Yes,Porto Loom Textiles
+PROD-0107,APP-FOO-0107,TrailPeak Organic Cotton Slip-On Loafers,Apparel & Fashion,Footwear,TrailPeak,13.97,39.99,65.07,1.16,4.5,262,2020-07-22,No,Hanoi Crest Apparel Ltd.
+PROD-0108,APP-ACT-0108,AuraFit Relaxed Track Pants,Apparel & Fashion,Activewear,AuraFit,47.68,117.99,59.59,1.39,3.9,344,2022-03-04,No,Porto Loom Textiles
+PROD-0109,APP-CAS-0109,CottonCraft Organic Cotton Oxford Shirt,Apparel & Fashion,Casual Wear,CottonCraft,11.39,27.49,58.57,0.48,4.9,161,2021-06-14,No,Porto Loom Textiles
+PROD-0110,APP-BAG-0110,UrbanThread Merino Tote Bag,Apparel & Fashion,Bags & Packs,UrbanThread,33.88,101.49,66.62,1.2,4.9,41,2023-10-13,No,Izmir Modern Knitwear
+PROD-0111,APP-OUT-0111,NordCoast Slim-Fit Trench Coat,Apparel & Fashion,Outerwear,NordCoast,44.05,102.99,57.23,1.3,4.3,20,2022-07-01,No,Hanoi Crest Apparel Ltd.
+PROD-0112,APP-FOO-0112,TrailPeak Thermal Chelsea Boots,Apparel & Fashion,Footwear,TrailPeak,62.55,169.99,63.2,0.72,4.3,540,2023-01-21,No,Porto Loom Textiles
+PROD-0113,APP-ACT-0113,PulseWear Waterproof Performance Tee,Apparel & Fashion,Activewear,PulseWear,63.95,144.99,55.89,1.08,4.6,32,2023-06-05,No,Izmir Modern Knitwear
+PROD-0114,APP-CAS-0114,Solstice Slim-Fit Chino Trousers v2,Apparel & Fashion,Casual Wear,Solstice,14.84,33.99,56.34,0.45,4.0,929,2024-04-16,No,Izmir Modern Knitwear
+PROD-0115,APP-BAG-0115,NomadCarry Waterproof Tote Bag,Apparel & Fashion,Bags & Packs,NomadCarry,31.96,97.99,67.38,0.9,4.5,437,2020-11-10,No,Izmir Modern Knitwear
+PROD-0116,APP-OUT-0116,PeakWeave Classic Parka,Apparel & Fashion,Outerwear,PeakWeave,7.21,19.99,63.93,0.21,4.5,436,2020-04-28,Yes,Porto Loom Textiles
+PROD-0117,APP-FOO-0117,UrbanThread Minimalist Slip-On Loafers,Apparel & Fashion,Footwear,UrbanThread,24.05,66.49,63.83,0.56,3.8,169,2023-11-09,No,Izmir Modern Knitwear
+PROD-0118,APP-ACT-0118,FlexForm Classic Yoga Leggings,Apparel & Fashion,Activewear,FlexForm,62.25,173.99,64.22,0.49,3.8,18,2023-10-12,No,Izmir Modern Knitwear
+PROD-0119,APP-CAS-0119,CottonCraft Thermal Knit Sweater,Apparel & Fashion,Casual Wear,CottonCraft,72.95,203.99,64.24,1.03,4.2,27,2024-01-26,No,Izmir Modern Knitwear
+PROD-0120,APP-BAG-0120,RidgePack Relaxed Tote Bag,Apparel & Fashion,Bags & Packs,RidgePack,8.73,24.99,65.07,0.68,3.3,62,2024-09-14,No,Hanoi Crest Apparel Ltd.
+PROD-0121,APP-OUT-0121,PeakWeave Relaxed Fleece Pullover,Apparel & Fashion,Outerwear,PeakWeave,25.43,62.49,59.31,1.35,4.7,38,2023-05-21,No,Hanoi Crest Apparel Ltd.
+PROD-0122,APP-FOO-0122,StrideLabs Organic Cotton Running Sneakers,Apparel & Fashion,Footwear,StrideLabs,8.97,21.99,59.21,0.45,4.5,160,2023-06-07,No,Hanoi Crest Apparel Ltd.
+PROD-0123,APP-ACT-0123,FlexForm Slim-Fit Zip Hoodie,Apparel & Fashion,Activewear,FlexForm,17.36,47.99,63.83,0.98,4.6,80,2024-12-04,No,Hanoi Crest Apparel Ltd.
+PROD-0124,APP-CAS-0124,Solstice Lightweight Chino Trousers,Apparel & Fashion,Casual Wear,Solstice,28.3,79.0,64.18,0.41,4.4,22,2021-04-09,Yes,Hanoi Crest Apparel Ltd.
+PROD-0125,APP-BAG-0125,RidgePack Slim-Fit Laptop Sleeve,Apparel & Fashion,Bags & Packs,RidgePack,15.81,47.99,67.06,0.41,4.4,30,2020-01-19,No,Porto Loom Textiles
+PROD-0126,APP-OUT-0126,NordCoast All-Season Puffer Vest,Apparel & Fashion,Outerwear,NordCoast,49.99,117.49,57.45,0.41,4.2,57,2023-01-24,No,Porto Loom Textiles
+PROD-0127,APP-FOO-0127,StrideLabs Lightweight Trail Shoes,Apparel & Fashion,Footwear,StrideLabs,14.94,40.99,63.55,1.15,4.9,68,2022-08-02,Yes,Izmir Modern Knitwear
+PROD-0128,APP-ACT-0128,AuraFit Merino Training Shorts,Apparel & Fashion,Activewear,AuraFit,35.81,90.49,60.43,1.19,4.7,137,2023-02-19,No,Izmir Modern Knitwear
+PROD-0129,APP-CAS-0129,Solstice All-Season Oxford Shirt,Apparel & Fashion,Casual Wear,Solstice,17.24,48.49,64.45,0.25,4.0,38,2021-05-04,No,Hanoi Crest Apparel Ltd.
+PROD-0130,APP-BAG-0130,NomadCarry Slim-Fit Crossbody Sling v2,Apparel & Fashion,Bags & Packs,NomadCarry,14.7,36.99,60.26,0.39,4.6,391,2023-08-18,No,Hanoi Crest Apparel Ltd.
+PROD-0131,APP-OUT-0131,PeakWeave Thermal Shell Jacket,Apparel & Fashion,Outerwear,PeakWeave,84.36,195.99,56.96,1.19,4.8,19,2021-06-11,No,Porto Loom Textiles
+PROD-0132,APP-FOO-0132,UrbanThread Thermal Trail Shoes,Apparel & Fashion,Footwear,UrbanThread,10.3,23.99,57.07,1.38,4.0,668,2020-02-29,No,Porto Loom Textiles
+PROD-0133,APP-ACT-0133,PulseWear All-Season Performance Tee,Apparel & Fashion,Activewear,PulseWear,11.79,29.99,60.69,0.81,4.9,38,2024-05-21,No,Izmir Modern Knitwear
+PROD-0134,APP-CAS-0134,Solstice Minimalist Knit Sweater,Apparel & Fashion,Casual Wear,Solstice,15.48,34.49,55.12,0.81,3.9,181,2021-09-14,No,Izmir Modern Knitwear
+PROD-0135,APP-BAG-0135,RidgePack Organic Cotton Crossbody Sling,Apparel & Fashion,Bags & Packs,RidgePack,21.57,50.0,56.86,0.88,4.6,677,2022-10-09,No,Hanoi Crest Apparel Ltd.
+PROD-0136,APP-OUT-0136,PeakWeave Slim-Fit Fleece Pullover,Apparel & Fashion,Outerwear,PeakWeave,11.18,32.99,66.11,0.7,4.9,534,2024-12-01,No,Izmir Modern Knitwear
+PROD-0137,APP-FOO-0137,StrideLabs All-Season Canvas Low-Tops,Apparel & Fashion,Footwear,StrideLabs,57.06,140.99,59.53,1.32,4.3,67,2023-10-12,No,Porto Loom Textiles
+PROD-0138,APP-ACT-0138,AuraFit Minimalist Track Pants,Apparel & Fashion,Activewear,AuraFit,47.05,121.0,61.12,0.81,4.3,20,2023-07-11,No,Hanoi Crest Apparel Ltd.
+PROD-0139,APP-CAS-0139,CottonCraft All-Season Oxford Shirt,Apparel & Fashion,Casual Wear,CottonCraft,33.54,76.99,56.44,0.38,4.3,184,2020-05-05,No,Hanoi Crest Apparel Ltd.
+PROD-0140,APP-BAG-0140,RidgePack Organic Cotton Commuter Backpack,Apparel & Fashion,Bags & Packs,RidgePack,23.84,57.0,58.18,1.13,4.4,814,2024-04-09,No,Hanoi Crest Apparel Ltd.
+PROD-0141,APP-OUT-0141,PeakWeave Minimalist Puffer Vest,Apparel & Fashion,Outerwear,PeakWeave,18.3,46.99,61.06,1.32,4.6,84,2024-11-23,No,Izmir Modern Knitwear
+PROD-0142,APP-FOO-0142,TrailPeak Minimalist Trail Shoes,Apparel & Fashion,Footwear,TrailPeak,31.4,71.49,56.08,0.45,4.9,741,2022-09-30,No,Porto Loom Textiles
+PROD-0143,APP-ACT-0143,FlexForm Organic Cotton Training Shorts,Apparel & Fashion,Activewear,FlexForm,78.52,205.99,61.88,1.36,4.5,620,2021-07-21,No,Hanoi Crest Apparel Ltd.
+PROD-0144,APP-CAS-0144,Solstice Relaxed Chino Trousers,Apparel & Fashion,Casual Wear,Solstice,14.91,43.99,66.11,0.28,4.4,267,2022-02-12,No,Hanoi Crest Apparel Ltd.
+PROD-0145,APP-BAG-0145,UrbanThread Waterproof Crossbody Sling v2,Apparel & Fashion,Bags & Packs,UrbanThread,7.58,18.99,60.08,0.31,4.4,695,2020-09-29,No,Izmir Modern Knitwear
+PROD-0146,APP-OUT-0146,NordCoast Waterproof Puffer Vest,Apparel & Fashion,Outerwear,NordCoast,50.99,132.0,61.37,0.31,3.8,14,2022-04-20,No,Porto Loom Textiles
+PROD-0147,APP-FOO-0147,TrailPeak Classic Canvas Low-Tops,Apparel & Fashion,Footwear,TrailPeak,13.44,32.49,58.63,0.87,4.9,71,2024-09-27,No,Hanoi Crest Apparel Ltd.
+PROD-0148,APP-ACT-0148,PulseWear Slim-Fit Yoga Leggings,Apparel & Fashion,Activewear,PulseWear,18.17,51.0,64.37,1.4,4.5,114,2022-01-13,No,Izmir Modern Knitwear
+PROD-0149,APP-CAS-0149,CottonCraft Classic Oxford Shirt,Apparel & Fashion,Casual Wear,CottonCraft,14.51,35.99,59.68,1.02,4.2,15,2021-07-07,No,Porto Loom Textiles
+PROD-0150,APP-BAG-0150,RidgePack Slim-Fit Tote Bag,Apparel & Fashion,Bags & Packs,RidgePack,69.95,187.99,62.79,1.23,4.7,685,2022-01-03,No,Porto Loom Textiles
+PROD-0151,APP-OUT-0151,UrbanThread All-Season Shell Jacket,Apparel & Fashion,Outerwear,UrbanThread,9.27,21.0,55.86,0.6,4.4,22,2020-04-04,No,Izmir Modern Knitwear
+PROD-0152,APP-FOO-0152,StrideLabs Waterproof Chelsea Boots,Apparel & Fashion,Footwear,StrideLabs,32.95,75.99,56.64,0.96,4.5,41,2021-04-17,No,Izmir Modern Knitwear
+PROD-0153,APP-ACT-0153,PulseWear Thermal Zip Hoodie,Apparel & Fashion,Activewear,PulseWear,16.96,51.99,67.38,0.87,4.6,86,2022-05-29,No,Hanoi Crest Apparel Ltd.
+PROD-0154,APP-CAS-0154,CottonCraft Slim-Fit Knit Sweater,Apparel & Fashion,Casual Wear,CottonCraft,78.68,179.0,56.04,1.03,4.9,445,2022-03-12,No,Izmir Modern Knitwear
+PROD-0155,APP-BAG-0155,UrbanThread All-Season Crossbody Sling,Apparel & Fashion,Bags & Packs,UrbanThread,29.61,70.0,57.7,0.9,3.5,72,2024-02-15,No,Porto Loom Textiles
+PROD-0156,APP-OUT-0156,UrbanThread Organic Cotton Parka,Apparel & Fashion,Outerwear,UrbanThread,20.23,56.99,64.5,0.3,4.9,254,2020-08-19,No,Izmir Modern Knitwear
+PROD-0157,APP-FOO-0157,TrailPeak Slim-Fit Chelsea Boots,Apparel & Fashion,Footwear,TrailPeak,23.94,63.99,62.59,0.83,4.1,76,2021-09-03,No,Izmir Modern Knitwear
+PROD-0158,APP-ACT-0158,AuraFit Organic Cotton Yoga Leggings,Apparel & Fashion,Activewear,AuraFit,81.52,180.99,54.96,1.22,4.7,253,2021-08-21,No,Porto Loom Textiles
+PROD-0159,APP-CAS-0159,Solstice Minimalist Midi Dress,Apparel & Fashion,Casual Wear,Solstice,34.03,78.0,56.37,0.25,4.3,29,2024-03-20,No,Porto Loom Textiles
+PROD-0160,APP-BAG-0160,NomadCarry Merino Tote Bag,Apparel & Fashion,Bags & Packs,NomadCarry,28.84,83.99,65.66,0.33,4.0,343,2020-10-26,No,Porto Loom Textiles
+PROD-0161,APP-OUT-0161,UrbanThread Minimalist Shell Jacket,Apparel & Fashion,Outerwear,UrbanThread,19.39,52.0,62.71,0.58,4.9,940,2023-11-21,No,Porto Loom Textiles
+PROD-0162,APP-FOO-0162,StrideLabs Classic Chelsea Boots,Apparel & Fashion,Footwear,StrideLabs,15.59,38.0,58.97,0.93,4.9,98,2023-02-03,No,Porto Loom Textiles
+PROD-0163,APP-ACT-0163,AuraFit Waterproof Zip Hoodie,Apparel & Fashion,Activewear,AuraFit,29.75,79.49,62.57,0.33,4.9,270,2022-12-29,No,Hanoi Crest Apparel Ltd.
+PROD-0164,APP-CAS-0164,UrbanThread Slim-Fit Oxford Shirt,Apparel & Fashion,Casual Wear,UrbanThread,41.81,109.49,61.81,0.22,4.9,14,2022-07-14,No,Porto Loom Textiles
+PROD-0165,APP-BAG-0165,UrbanThread Organic Cotton Commuter Backpack,Apparel & Fashion,Bags & Packs,UrbanThread,6.62,19.99,66.88,1.21,3.9,57,2023-03-30,No,Izmir Modern Knitwear
+PROD-0166,APP-OUT-0166,UrbanThread Lightweight Parka,Apparel & Fashion,Outerwear,UrbanThread,58.37,139.99,58.3,1.04,4.4,152,2024-09-16,No,Izmir Modern Knitwear
+PROD-0167,APP-FOO-0167,StrideLabs Classic Running Sneakers,Apparel & Fashion,Footwear,StrideLabs,10.7,30.99,65.47,0.43,4.4,46,2021-11-16,No,Izmir Modern Knitwear
+PROD-0168,APP-ACT-0168,AuraFit Classic Performance Tee,Apparel & Fashion,Activewear,AuraFit,52.35,117.99,55.63,0.81,4.3,94,2022-09-11,No,Hanoi Crest Apparel Ltd.
+PROD-0169,APP-CAS-0169,UrbanThread Relaxed Denim Jacket,Apparel & Fashion,Casual Wear,UrbanThread,26.02,69.99,62.82,1.29,3.7,182,2023-02-13,No,Hanoi Crest Apparel Ltd.
+PROD-0170,APP-BAG-0170,RidgePack Merino Laptop Sleeve,Apparel & Fashion,Bags & Packs,RidgePack,12.11,33.99,64.37,0.62,4.4,660,2021-01-26,No,Porto Loom Textiles
+PROD-0171,APP-OUT-0171,PeakWeave Lightweight Trench Coat,Apparel & Fashion,Outerwear,PeakWeave,10.99,25.49,56.89,0.79,4.0,586,2023-02-19,No,Hanoi Crest Apparel Ltd.
+PROD-0172,APP-FOO-0172,UrbanThread Slim-Fit Canvas Low-Tops,Apparel & Fashion,Footwear,UrbanThread,35.21,94.49,62.74,0.93,4.2,86,2025-02-21,No,Hanoi Crest Apparel Ltd.
+PROD-0173,APP-ACT-0173,PulseWear Minimalist Track Pants,Apparel & Fashion,Activewear,PulseWear,36.46,102.99,64.6,0.5,4.9,80,2022-07-16,No,Izmir Modern Knitwear
+PROD-0174,APP-CAS-0174,CottonCraft Minimalist Denim Jacket,Apparel & Fashion,Casual Wear,CottonCraft,25.61,68.99,62.88,1.07,4.0,29,2022-01-02,No,Hanoi Crest Apparel Ltd.
+PROD-0175,APP-BAG-0175,UrbanThread Classic Laptop Sleeve,Apparel & Fashion,Bags & Packs,UrbanThread,16.87,41.0,58.85,0.63,3.7,172,2022-04-01,No,Hanoi Crest Apparel Ltd.
+PROD-0176,HOM-KIT-0176,BrewCraft Stainless Steel Air Fryer,Home & Kitchen,Kitchen Appliances,BrewCraft,32.04,59.99,46.59,2.28,4.6,238,2023-06-16,No,Guadalajara Ceramic Studio
+PROD-0177,HOM-COO-0177,IronHearth Artisan Cutting Board,Home & Kitchen,Cookware,IronHearth,134.03,258.0,48.05,5.34,4.3,320,2023-11-19,Yes,Osaka Living Goods
+PROD-0178,HOM-BED-0178,CloudLoom Stainless Steel Cotton Towel Set,Home & Kitchen,Bedding & Bath,CloudLoom,141.68,309.49,54.22,1.8,4.0,183,2020-03-05,No,Bergen Homeware GmbH
+PROD-0179,HOM-LIG-0179,NordicHome Insulated Desk Lamp,Home & Kitchen,Lighting,NordicHome,60.38,146.0,58.64,5.35,4.3,449,2022-08-05,Yes,Bergen Homeware GmbH
+PROD-0180,HOM-STO-0180,TidySpace Artisan Picture Frame,Home & Kitchen,Storage & Decor,TidySpace,141.79,328.99,56.9,5.46,4.5,83,2021-12-05,No,Guadalajara Ceramic Studio
+PROD-0181,HOM-KIT-0181,NordicHome Stainless Steel Espresso Maker,Home & Kitchen,Kitchen Appliances,NordicHome,91.49,194.0,52.84,5.66,4.9,13,2020-03-01,No,Bergen Homeware GmbH
+PROD-0182,HOM-COO-0182,IronHearth Ergonomic Cast Iron Skillet,Home & Kitchen,Cookware,IronHearth,15.4,29.99,48.65,4.59,4.4,280,2020-12-18,No,Osaka Living Goods
+PROD-0183,HOM-BED-0183,PureRest Bamboo Cotton Towel Set,Home & Kitchen,Bedding & Bath,PureRest,16.72,35.99,53.54,5.71,4.6,404,2020-05-21,No,Bergen Homeware GmbH
+PROD-0184,HOM-LIG-0184,LumaHome Artisan Dimmer Torch,Home & Kitchen,Lighting,LumaHome,25.1,60.49,58.51,1.86,4.5,27,2020-07-31,No,Osaka Living Goods
+PROD-0185,HOM-STO-0185,NordicHome Digital Woven Basket,Home & Kitchen,Storage & Decor,NordicHome,103.76,218.99,52.62,5.3,4.5,47,2021-09-20,No,Osaka Living Goods
+PROD-0186,HOM-KIT-0186,BrewCraft Stainless Steel Air Fryer v2,Home & Kitchen,Kitchen Appliances,BrewCraft,16.22,30.99,47.66,0.94,3.9,28,2025-04-27,No,Osaka Living Goods
+PROD-0187,HOM-COO-0187,ChefNest Matte Black Nonstick Pan Set,Home & Kitchen,Cookware,ChefNest,8.0,18.49,56.73,2.79,4.8,23,2023-12-14,No,Bergen Homeware GmbH
+PROD-0188,HOM-BED-0188,CloudLoom Ceramic Weighted Blanket,Home & Kitchen,Bedding & Bath,CloudLoom,94.53,180.49,47.63,0.71,4.0,18,2021-06-21,No,Guadalajara Ceramic Studio
+PROD-0189,HOM-LIG-0189,WarmGlow Digital Floor Lamp,Home & Kitchen,Lighting,WarmGlow,17.41,43.0,59.51,3.84,4.2,20,2020-02-19,No,Osaka Living Goods
+PROD-0190,HOM-STO-0190,NordicHome Bamboo Wall Shelf Set,Home & Kitchen,Storage & Decor,NordicHome,27.34,51.0,46.39,2.02,4.0,213,2025-02-23,Yes,Bergen Homeware GmbH
+PROD-0191,HOM-KIT-0191,NordicHome Stainless Steel Blender Pro,Home & Kitchen,Kitchen Appliances,NordicHome,11.65,23.99,51.44,6.53,4.7,302,2024-09-01,No,Guadalajara Ceramic Studio
+PROD-0192,HOM-COO-0192,IronHearth Ergonomic Dutch Oven,Home & Kitchen,Cookware,IronHearth,146.56,273.99,46.51,7.39,4.6,67,2022-09-07,No,Guadalajara Ceramic Studio
+PROD-0193,HOM-BED-0193,PureRest Stainless Steel Memory Foam Pillow,Home & Kitchen,Bedding & Bath,Generic / Unbranded,57.19,118.99,51.94,6.99,4.4,697,2020-06-26,No,Osaka Living Goods
+PROD-0194,HOM-LIG-0194,NordicHome Stainless Steel Desk Lamp,Home & Kitchen,Lighting,NordicHome,42.02,77.99,46.12,1.17,4.9,19,2021-07-10,No,Bergen Homeware GmbH
+PROD-0195,HOM-STO-0195,NordicHome HEPA Pantry Canisters,Home & Kitchen,Storage & Decor,NordicHome,24.11,56.49,57.32,5.61,4.9,27,2020-06-16,No,Bergen Homeware GmbH
+PROD-0196,HOM-KIT-0196,ChefNest Handwoven Espresso Maker,Home & Kitchen,Kitchen Appliances,ChefNest,28.4,57.0,50.18,3.15,4.4,41,2025-05-14,No,Guadalajara Ceramic Studio
+PROD-0197,HOM-COO-0197,IronHearth Matte Black Nonstick Pan Set,Home & Kitchen,Cookware,IronHearth,53.46,100.99,47.06,1.33,4.1,68,2021-02-24,No,Osaka Living Goods
+PROD-0198,HOM-BED-0198,PureRest Bamboo Linen Duvet Set,Home & Kitchen,Bedding & Bath,PureRest,37.69,83.99,55.13,2.66,4.1,96,2024-01-28,No,Bergen Homeware GmbH
+PROD-0199,HOM-LIG-0199,NordicHome Matte Black Floor Lamp,Home & Kitchen,Lighting,NordicHome,7.31,16.99,56.97,4.76,3.9,203,2022-02-22,No,Guadalajara Ceramic Studio
+PROD-0200,HOM-STO-0200,NordicHome Handwoven Woven Basket,Home & Kitchen,Storage & Decor,NordicHome,78.93,154.49,48.91,4.17,4.4,66,2024-07-22,No,Guadalajara Ceramic Studio
+PROD-0201,HOM-KIT-0201,BrewCraft Handwoven Coffee Grinder,Home & Kitchen,Kitchen Appliances,BrewCraft,71.02,142.99,50.33,3.75,4.5,600,2020-12-17,No,Guadalajara Ceramic Studio
+PROD-0202,HOM-COO-0202,ChefNest Digital Nonstick Pan Set,Home & Kitchen,Cookware,ChefNest,147.09,273.49,46.22,5.36,4.5,21,2020-06-28,No,Guadalajara Ceramic Studio
+PROD-0203,HOM-BED-0203,PureRest Stainless Steel Memory Foam Pillow v2,Home & Kitchen,Bedding & Bath,PureRest,40.41,97.99,58.76,4.2,4.6,329,2023-07-11,No,Guadalajara Ceramic Studio
+PROD-0204,HOM-LIG-0204,WarmGlow Stainless Steel Desk Lamp,Home & Kitchen,Lighting,WarmGlow,43.26,82.99,47.87,0.83,4.9,394,2020-07-22,No,Guadalajara Ceramic Studio
+PROD-0205,HOM-STO-0205,TidySpace Handwoven Pantry Canisters,Home & Kitchen,Storage & Decor,TidySpace,82.52,173.49,52.44,2.42,4.7,32,2022-08-27,No,Osaka Living Goods
+PROD-0206,HOM-KIT-0206,ChefNest Digital Pour-Over Kettle,Home & Kitchen,Kitchen Appliances,ChefNest,79.65,180.99,55.99,3.62,4.2,574,2021-11-25,No,Guadalajara Ceramic Studio
+PROD-0207,HOM-COO-0207,CulinaryArt Ergonomic Cutting Board,Home & Kitchen,Cookware,CulinaryArt,15.1,27.99,46.05,7.37,4.5,750,2022-12-17,No,Bergen Homeware GmbH
+PROD-0208,HOM-BED-0208,NordicHome Ergonomic Linen Duvet Set,Home & Kitchen,Bedding & Bath,NordicHome,9.83,18.49,46.84,1.09,3.7,107,2020-05-25,No,Bergen Homeware GmbH
+PROD-0209,HOM-LIG-0209,NordicHome Stainless Steel Floor Lamp,Home & Kitchen,Lighting,NordicHome,20.41,40.99,50.21,6.83,4.0,26,2025-06-22,No,Guadalajara Ceramic Studio
+PROD-0210,HOM-STO-0210,TidySpace Handwoven Pantry Canisters v2,Home & Kitchen,Storage & Decor,TidySpace,157.76,303.99,48.1,1.19,4.5,47,2020-02-25,No,Guadalajara Ceramic Studio
+PROD-0211,HOM-KIT-0211,BrewCraft Matte Black Pour-Over Kettle,Home & Kitchen,Kitchen Appliances,BrewCraft,168.97,322.0,47.52,4.99,4.8,658,2022-11-06,Yes,Bergen Homeware GmbH
+PROD-0212,HOM-COO-0212,IronHearth Artisan Cutting Board v2,Home & Kitchen,Cookware,IronHearth,124.15,265.99,53.33,5.26,4.4,12,2020-04-22,No,Osaka Living Goods
+PROD-0213,HOM-BED-0213,PureRest Artisan Linen Duvet Set,Home & Kitchen,Bedding & Bath,PureRest,11.95,24.99,52.18,3.84,4.8,22,2021-11-13,No,Guadalajara Ceramic Studio
+PROD-0214,HOM-LIG-0214,NordicHome Bamboo Dimmer Torch,Home & Kitchen,Lighting,NordicHome,86.19,203.0,57.54,1.57,4.3,732,2022-02-09,No,Guadalajara Ceramic Studio
+PROD-0215,HOM-STO-0215,NordicHome Stainless Steel Wall Shelf Set,Home & Kitchen,Storage & Decor,NordicHome,20.15,38.49,47.65,5.43,4.3,544,2021-01-09,No,Bergen Homeware GmbH
+PROD-0216,HOM-KIT-0216,BrewCraft Stainless Steel Pour-Over Kettle,Home & Kitchen,Kitchen Appliances,BrewCraft,21.62,49.99,56.75,3.48,4.0,17,2024-03-16,No,Guadalajara Ceramic Studio
+PROD-0217,HOM-COO-0217,CulinaryArt Bamboo Dutch Oven,Home & Kitchen,Cookware,CulinaryArt,19.74,48.99,59.71,0.59,3.5,35,2022-11-15,No,Osaka Living Goods
+PROD-0218,HOM-BED-0218,CloudLoom Ceramic Linen Duvet Set,Home & Kitchen,Bedding & Bath,CloudLoom,10.67,19.99,46.62,1.57,4.7,86,2020-02-20,Yes,Guadalajara Ceramic Studio
+PROD-0219,HOM-LIG-0219,LumaHome Ceramic Desk Lamp,Home & Kitchen,Lighting,LumaHome,15.57,29.49,47.2,5.09,4.3,84,2024-01-24,No,Bergen Homeware GmbH
+PROD-0220,HOM-STO-0220,CraftNest Handwoven Picture Frame,Home & Kitchen,Storage & Decor,CraftNest,12.4,27.99,55.7,7.14,4.0,24,2024-10-13,No,Guadalajara Ceramic Studio
+PROD-0221,HOM-KIT-0221,ChefNest Insulated Air Fryer,Home & Kitchen,Kitchen Appliances,ChefNest,9.05,20.99,56.88,1.92,4.9,808,2021-04-10,Yes,Osaka Living Goods
+PROD-0222,HOM-COO-0222,IronHearth Handwoven Cast Iron Skillet,Home & Kitchen,Cookware,IronHearth,9.42,20.99,55.12,5.67,4.9,145,2021-08-25,No,Osaka Living Goods
+PROD-0223,HOM-BED-0223,NordicHome Handwoven Cotton Towel Set,Home & Kitchen,Bedding & Bath,Generic / Unbranded,86.6,168.49,48.6,0.82,4.4,219,2020-12-10,No,Bergen Homeware GmbH
+PROD-0224,HOM-LIG-0224,WarmGlow Insulated Floor Lamp,Home & Kitchen,Lighting,WarmGlow,8.89,16.49,46.09,6.8,4.9,50,2022-05-30,No,Bergen Homeware GmbH
+PROD-0225,HOM-STO-0225,NordicHome Ceramic Pantry Canisters,Home & Kitchen,Storage & Decor,NordicHome,12.63,25.49,50.45,0.88,4.9,14,2025-01-07,No,Osaka Living Goods
+PROD-0226,HOM-KIT-0226,NordicHome Digital Blender Pro,Home & Kitchen,Kitchen Appliances,NordicHome,8.84,18.99,53.45,0.46,4.9,547,2020-09-17,No,Guadalajara Ceramic Studio
+PROD-0227,HOM-COO-0227,CulinaryArt HEPA Chef Knife 8-inch,Home & Kitchen,Cookware,CulinaryArt,33.5,66.99,49.99,0.46,3.8,384,2024-06-23,No,Guadalajara Ceramic Studio
+PROD-0228,HOM-BED-0228,CloudLoom Matte Black Weighted Blanket,Home & Kitchen,Bedding & Bath,CloudLoom,57.08,133.99,57.4,5.78,4.8,100,2021-02-23,No,Guadalajara Ceramic Studio
+PROD-0229,HOM-LIG-0229,NordicHome Insulated Desk Lamp v2,Home & Kitchen,Lighting,NordicHome,82.34,196.99,58.2,4.29,4.5,144,2021-10-11,No,Guadalajara Ceramic Studio
+PROD-0230,HOM-STO-0230,CraftNest Ceramic Picture Frame,Home & Kitchen,Storage & Decor,CraftNest,115.19,218.0,47.16,6.41,3.7,36,2020-08-22,No,Guadalajara Ceramic Studio
+PROD-0231,HOM-KIT-0231,BrewCraft HEPA Blender Pro,Home & Kitchen,Kitchen Appliances,BrewCraft,8.87,19.99,55.63,0.64,4.9,867,2025-02-16,No,Osaka Living Goods
+PROD-0232,HOM-COO-0232,CulinaryArt Digital Dutch Oven,Home & Kitchen,Cookware,CulinaryArt,19.25,43.49,55.74,1.17,4.9,719,2021-09-13,No,Bergen Homeware GmbH
+PROD-0233,HOM-BED-0233,CloudLoom Digital Cotton Towel Set,Home & Kitchen,Bedding & Bath,CloudLoom,68.99,131.99,47.73,1.04,4.3,27,2021-05-12,No,Bergen Homeware GmbH
+PROD-0234,HOM-LIG-0234,WarmGlow Handwoven Bedside Sconce,Home & Kitchen,Lighting,WarmGlow,38.89,83.99,53.7,5.89,4.6,22,2022-01-22,No,Bergen Homeware GmbH
+PROD-0235,HOM-STO-0235,NordicHome HEPA Entryway Tray,Home & Kitchen,Storage & Decor,NordicHome,16.73,37.99,55.96,5.77,4.4,582,2022-11-12,No,Osaka Living Goods
+PROD-0236,HOM-KIT-0236,ChefNest Stainless Steel Pour-Over Kettle,Home & Kitchen,Kitchen Appliances,ChefNest,34.44,83.99,59.0,5.21,4.1,254,2021-11-30,No,Osaka Living Goods
+PROD-0237,HOM-COO-0237,IronHearth Ergonomic Cutting Board,Home & Kitchen,Cookware,IronHearth,94.82,181.99,47.9,6.38,4.0,15,2023-12-05,No,Guadalajara Ceramic Studio
+PROD-0238,HOM-BED-0238,CloudLoom Stainless Steel Bath Robe,Home & Kitchen,Bedding & Bath,CloudLoom,48.89,116.99,58.21,6.78,4.4,554,2024-11-10,Yes,Bergen Homeware GmbH
+PROD-0239,HOM-LIG-0239,NordicHome Digital Floor Lamp,Home & Kitchen,Lighting,NordicHome,9.59,19.99,52.03,7.11,4.9,352,2020-05-23,No,Guadalajara Ceramic Studio
+PROD-0240,HOM-STO-0240,TidySpace Ceramic Woven Basket,Home & Kitchen,Storage & Decor,TidySpace,61.11,113.99,46.39,3.77,4.8,16,2020-01-18,No,Bergen Homeware GmbH
+PROD-0241,HOM-KIT-0241,ChefNest Stainless Steel Blender Pro,Home & Kitchen,Kitchen Appliances,ChefNest,32.38,60.0,46.03,4.19,4.5,32,2021-11-06,No,Guadalajara Ceramic Studio
+PROD-0242,HOM-COO-0242,CulinaryArt Artisan Cast Iron Skillet,Home & Kitchen,Cookware,CulinaryArt,77.82,144.49,46.14,3.87,4.2,790,2021-12-01,No,Osaka Living Goods
+PROD-0243,HOM-BED-0243,NordicHome Artisan Memory Foam Pillow,Home & Kitchen,Bedding & Bath,NordicHome,30.55,67.99,55.07,2.93,4.4,190,2024-02-17,No,Bergen Homeware GmbH
+PROD-0244,HOM-LIG-0244,WarmGlow Insulated Bedside Sconce,Home & Kitchen,Lighting,WarmGlow,53.44,104.49,48.86,0.45,4.3,654,2024-11-01,No,Bergen Homeware GmbH
+PROD-0245,HOM-STO-0245,CraftNest Handwoven Pantry Canisters,Home & Kitchen,Storage & Decor,CraftNest,31.11,70.0,55.56,3.84,4.2,639,2024-04-14,No,Bergen Homeware GmbH
+PROD-0246,HOM-KIT-0246,NordicHome Insulated Blender Pro,Home & Kitchen,Kitchen Appliances,NordicHome,29.64,63.99,53.68,2.02,4.1,373,2022-01-15,No,Bergen Homeware GmbH
+PROD-0247,HOM-COO-0247,CulinaryArt Matte Black Dutch Oven,Home & Kitchen,Cookware,CulinaryArt,83.56,166.99,49.96,2.18,4.4,635,2023-06-03,No,Guadalajara Ceramic Studio
+PROD-0248,HOM-BED-0248,NordicHome Stainless Steel Cotton Towel Set,Home & Kitchen,Bedding & Bath,NordicHome,21.31,49.99,57.37,5.29,4.4,24,2020-10-16,No,Bergen Homeware GmbH
+PROD-0249,HOM-LIG-0249,NordicHome Ceramic Dimmer Torch,Home & Kitchen,Lighting,NordicHome,104.24,211.49,50.71,3.81,4.3,227,2021-01-19,No,Osaka Living Goods
+PROD-0250,HOM-STO-0250,NordicHome Ceramic Wall Shelf Set,Home & Kitchen,Storage & Decor,Generic / Unbranded,65.14,154.99,57.97,1.15,4.0,15,2025-03-18,No,Bergen Homeware GmbH
+PROD-0251,HOM-KIT-0251,NordicHome Insulated Espresso Maker,Home & Kitchen,Kitchen Appliances,NordicHome,14.1,30.99,54.5,2.34,4.1,73,2021-12-03,No,Guadalajara Ceramic Studio
+PROD-0252,HOM-COO-0252,CulinaryArt Matte Black Cutting Board,Home & Kitchen,Cookware,CulinaryArt,77.5,148.99,47.98,2.61,4.7,13,2020-08-01,No,Guadalajara Ceramic Studio
+PROD-0253,HOM-BED-0253,NordicHome Ceramic Linen Duvet Set,Home & Kitchen,Bedding & Bath,NordicHome,26.06,49.99,47.87,7.13,3.8,19,2021-07-06,Yes,Bergen Homeware GmbH
+PROD-0254,HOM-LIG-0254,WarmGlow HEPA Pendant Light,Home & Kitchen,Lighting,WarmGlow,164.96,311.0,46.96,6.23,4.5,28,2021-12-23,No,Guadalajara Ceramic Studio
+PROD-0255,HOM-STO-0255,TidySpace HEPA Picture Frame,Home & Kitchen,Storage & Decor,TidySpace,12.06,26.99,55.32,1.01,4.4,12,2020-10-23,No,Bergen Homeware GmbH
+PROD-0256,BTY-SKI-0256,VerveSkin SPF 50 Facial Serum,Beauty & Personal Care,Skincare,VerveSkin,32.2,125.49,74.34,0.57,4.7,573,2021-03-26,No,Lyon Botanical Labs
+PROD-0257,BTY-HAI-0257,BotaniHair Deep-Clean Scalp Oil,Beauty & Personal Care,Haircare,BotaniHair,5.52,16.49,66.53,0.7,4.4,141,2020-05-09,No,Seoul Derma Formulations
+PROD-0258,BTY-GRO-0258,PureGlow Revitalizing Electric Shaver,Beauty & Personal Care,Grooming,PureGlow,11.14,41.49,73.15,0.63,4.6,22,2023-10-18,No,Milan Essence Group
+PROD-0259,BTY-FRA-0259,VelvetMist Hydrating Woody Mist,Beauty & Personal Care,Fragrance,VelvetMist,40.41,126.99,68.18,0.68,4.9,33,2020-04-26,No,Milan Essence Group
+PROD-0260,BTY-SKI-0260,DermaBotanics Deep-Clean Eye Cream,Beauty & Personal Care,Skincare,DermaBotanics,6.16,18.99,67.56,0.35,4.9,22,2023-04-28,No,Seoul Derma Formulations
+PROD-0261,BTY-HAI-0261,SilkRoot Matte Leave-In Conditioner,Beauty & Personal Care,Haircare,SilkRoot,14.76,46.99,68.59,0.48,4.2,22,2023-08-25,No,Seoul Derma Formulations
+PROD-0262,BTY-GRO-0262,VerveMen Hydrating Electric Shaver,Beauty & Personal Care,Grooming,VerveMen,4.23,14.99,71.78,0.73,4.1,305,2022-12-30,No,Seoul Derma Formulations
+PROD-0263,BTY-FRA-0263,VelvetMist Signature Eau de Parfum 50ml,Beauty & Personal Care,Fragrance,VelvetMist,23.49,87.99,73.3,0.79,4.3,17,2020-12-01,No,Milan Essence Group
+PROD-0264,BTY-SKI-0264,VerveSkin Revitalizing Cleansing Balm,Beauty & Personal Care,Skincare,VerveSkin,27.84,107.49,74.1,0.32,3.8,172,2022-08-19,No,Lyon Botanical Labs
+PROD-0265,BTY-HAI-0265,SilkRoot Nourishing Thermal Brush,Beauty & Personal Care,Haircare,SilkRoot,17.66,52.99,66.67,0.67,4.1,168,2020-12-07,No,Milan Essence Group
+PROD-0266,BTY-GRO-0266,PureGlow Signature Post-Shave Lotion,Beauty & Personal Care,Grooming,PureGlow,28.22,82.0,65.59,0.1,4.6,647,2023-09-30,No,Seoul Derma Formulations
+PROD-0267,BTY-FRA-0267,SolisScent Signature Woody Mist,Beauty & Personal Care,Fragrance,SolisScent,7.02,18.99,63.03,0.6,4.0,77,2022-05-20,No,Lyon Botanical Labs
+PROD-0268,BTY-SKI-0268,VerveSkin Revitalizing Clay Mask,Beauty & Personal Care,Skincare,VerveSkin,25.04,77.99,67.89,0.13,4.2,13,2022-09-08,No,Milan Essence Group
+PROD-0269,BTY-HAI-0269,SilkRoot Signature Scalp Oil,Beauty & Personal Care,Haircare,SilkRoot,35.52,126.0,71.81,0.65,4.8,291,2022-11-14,No,Milan Essence Group
+PROD-0270,BTY-GRO-0270,PureGlow SPF 50 Electric Shaver,Beauty & Personal Care,Grooming,PureGlow,9.72,30.99,68.64,0.19,4.3,179,2022-07-17,No,Lyon Botanical Labs
+PROD-0271,BTY-FRA-0271,VelvetMist Botanical Eau de Parfum 50ml,Beauty & Personal Care,Fragrance,VelvetMist,34.56,106.99,67.7,0.79,4.4,686,2024-11-08,No,Milan Essence Group
+PROD-0272,BTY-SKI-0272,DermaBotanics Matte Clay Mask,Beauty & Personal Care,Skincare,DermaBotanics,3.76,12.99,71.05,0.66,4.1,13,2021-11-06,No,Lyon Botanical Labs
+PROD-0273,BTY-HAI-0273,SilkRoot Gentle Leave-In Conditioner,Beauty & Personal Care,Haircare,SilkRoot,11.1,39.0,71.54,0.47,3.5,240,2022-07-07,No,Lyon Botanical Labs
+PROD-0274,BTY-GRO-0274,BladeCraft Nourishing Beard Trimmer,Beauty & Personal Care,Grooming,BladeCraft,15.09,60.99,75.26,0.5,4.5,21,2024-10-10,No,Seoul Derma Formulations
+PROD-0275,BTY-FRA-0275,SolisScent Signature Discovery Trio,Beauty & Personal Care,Fragrance,SolisScent,39.49,138.99,71.59,0.59,4.4,66,2021-01-18,No,Milan Essence Group
+PROD-0276,BTY-SKI-0276,PureGlow Botanical Daily Moisturizer,Beauty & Personal Care,Skincare,PureGlow,22.73,70.0,67.53,0.47,4.9,37,2020-08-13,No,Milan Essence Group
+PROD-0277,BTY-HAI-0277,PureGlow Botanical Leave-In Conditioner,Beauty & Personal Care,Haircare,PureGlow,36.08,105.49,65.8,0.47,3.6,16,2023-04-20,Yes,Seoul Derma Formulations
+PROD-0278,BTY-GRO-0278,BladeCraft Botanical Beard Trimmer,Beauty & Personal Care,Grooming,BladeCraft,4.46,15.99,72.11,0.41,4.1,52,2021-08-13,No,Milan Essence Group
+PROD-0279,BTY-FRA-0279,AtelierNote Revitalizing Citrus Cologne,Beauty & Personal Care,Fragrance,AtelierNote,13.68,36.99,63.02,0.74,4.6,576,2024-09-03,No,Milan Essence Group
+PROD-0280,BTY-SKI-0280,PureGlow Nourishing Clay Mask,Beauty & Personal Care,Skincare,PureGlow,7.91,24.49,67.7,0.33,4.1,843,2023-04-25,No,Milan Essence Group
+PROD-0281,BTY-HAI-0281,BotaniHair Nourishing Scalp Oil,Beauty & Personal Care,Haircare,BotaniHair,9.17,25.99,64.72,0.76,4.5,13,2020-08-26,No,Seoul Derma Formulations
+PROD-0282,BTY-GRO-0282,VerveMen Matte Beard Trimmer,Beauty & Personal Care,Grooming,VerveMen,5.68,23.49,75.82,0.45,3.8,549,2022-12-01,No,Lyon Botanical Labs
+PROD-0283,BTY-FRA-0283,AtelierNote Hydrating Citrus Cologne,Beauty & Personal Care,Fragrance,AtelierNote,7.61,23.49,67.6,0.34,4.5,470,2022-10-03,No,Seoul Derma Formulations
+PROD-0284,BTY-SKI-0284,PureGlow Revitalizing Facial Serum,Beauty & Personal Care,Skincare,PureGlow,9.03,30.49,70.38,0.21,4.0,203,2020-03-16,No,Lyon Botanical Labs
+PROD-0285,BTY-HAI-0285,BotaniHair Deep-Clean Thermal Brush,Beauty & Personal Care,Haircare,BotaniHair,26.44,74.99,64.74,0.37,4.0,17,2022-11-18,No,Seoul Derma Formulations
+PROD-0286,BTY-GRO-0286,VerveMen Deep-Clean Nail Care Kit,Beauty & Personal Care,Grooming,VerveMen,12.46,35.49,64.89,0.41,3.7,130,2024-03-13,No,Milan Essence Group
+PROD-0287,BTY-FRA-0287,SolisScent Matte Eau de Parfum 50ml,Beauty & Personal Care,Fragrance,SolisScent,5.01,18.0,72.17,0.69,4.2,481,2021-03-18,No,Lyon Botanical Labs
+PROD-0288,BTY-SKI-0288,PureGlow Botanical Eye Cream,Beauty & Personal Care,Skincare,PureGlow,3.32,12.99,74.44,0.27,4.9,15,2022-06-05,No,Seoul Derma Formulations
+PROD-0289,BTY-HAI-0289,SilkRoot Vitamin C Ionic Hair Dryer,Beauty & Personal Care,Haircare,SilkRoot,6.56,18.99,65.46,0.17,3.7,188,2021-12-25,No,Milan Essence Group
+PROD-0290,BTY-GRO-0290,BladeCraft Gentle Beard Trimmer,Beauty & Personal Care,Grooming,BladeCraft,3.54,12.99,72.75,0.13,4.1,584,2024-09-22,No,Lyon Botanical Labs
+PROD-0291,BTY-FRA-0291,SolisScent Botanical Eau de Parfum 50ml,Beauty & Personal Care,Fragrance,SolisScent,5.62,16.99,66.92,0.33,4.7,26,2024-05-03,No,Lyon Botanical Labs
+PROD-0292,BTY-SKI-0292,PureGlow Matte Facial Serum,Beauty & Personal Care,Skincare,PureGlow,15.95,50.99,68.72,0.41,4.5,24,2020-11-27,No,Lyon Botanical Labs
+PROD-0293,BTY-HAI-0293,PureGlow SPF 50 Scalp Oil,Beauty & Personal Care,Haircare,PureGlow,14.52,39.99,63.69,0.77,4.1,27,2023-04-02,No,Milan Essence Group
+PROD-0294,BTY-GRO-0294,VerveMen Vitamin C Beard Trimmer,Beauty & Personal Care,Grooming,VerveMen,35.06,112.99,68.97,0.1,4.5,150,2023-11-29,Yes,Seoul Derma Formulations
+PROD-0295,BTY-FRA-0295,SolisScent Gentle Citrus Cologne,Beauty & Personal Care,Fragrance,SolisScent,5.83,22.99,74.64,0.52,4.8,50,2024-07-23,No,Lyon Botanical Labs
+PROD-0296,BTY-SKI-0296,PureGlow Gentle Facial Serum,Beauty & Personal Care,Skincare,PureGlow,21.34,58.49,63.52,0.61,4.8,85,2021-02-02,No,Lyon Botanical Labs
+PROD-0297,BTY-HAI-0297,BotaniHair Deep-Clean Repair Shampoo,Beauty & Personal Care,Haircare,BotaniHair,22.45,68.99,67.46,0.6,4.6,53,2023-10-13,No,Milan Essence Group
+PROD-0298,BTY-GRO-0298,BladeCraft Revitalizing Post-Shave Lotion,Beauty & Personal Care,Grooming,BladeCraft,19.91,76.0,73.8,0.57,3.4,358,2020-08-23,Yes,Milan Essence Group
+PROD-0299,BTY-FRA-0299,SolisScent Deep-Clean Travel Spray Set,Beauty & Personal Care,Fragrance,SolisScent,26.68,86.49,69.15,0.34,4.7,47,2022-08-13,No,Lyon Botanical Labs
+PROD-0300,BTY-SKI-0300,PureGlow Deep-Clean Facial Serum,Beauty & Personal Care,Skincare,PureGlow,30.55,122.49,75.06,0.1,4.5,104,2020-11-29,No,Seoul Derma Formulations
+PROD-0301,BTY-HAI-0301,BotaniHair Signature Thermal Brush,Beauty & Personal Care,Haircare,BotaniHair,28.61,82.99,65.53,0.29,4.9,395,2020-06-17,No,Milan Essence Group
+PROD-0302,BTY-GRO-0302,PureGlow Botanical Beard Trimmer,Beauty & Personal Care,Grooming,PureGlow,8.32,32.99,74.78,0.4,4.0,867,2024-02-02,No,Milan Essence Group
+PROD-0303,BTY-FRA-0303,VelvetMist Vitamin C Eau de Parfum 50ml,Beauty & Personal Care,Fragrance,VelvetMist,25.25,84.99,70.29,0.37,4.5,199,2023-01-24,No,Milan Essence Group
+PROD-0304,BTY-SKI-0304,VerveSkin Hydrating Eye Cream,Beauty & Personal Care,Skincare,VerveSkin,8.84,25.49,65.32,0.49,4.0,70,2024-01-09,No,Lyon Botanical Labs
+PROD-0305,BTY-HAI-0305,BotaniHair Vitamin C Ionic Hair Dryer,Beauty & Personal Care,Haircare,BotaniHair,19.68,81.99,76.0,0.2,4.9,38,2022-02-25,No,Lyon Botanical Labs
+PROD-0306,BTY-GRO-0306,VerveMen Revitalizing Beard Trimmer,Beauty & Personal Care,Grooming,VerveMen,36.46,129.99,71.95,0.57,3.9,195,2020-08-07,No,Milan Essence Group
+PROD-0307,BTY-FRA-0307,SolisScent Hydrating Eau de Parfum 50ml,Beauty & Personal Care,Fragrance,SolisScent,13.32,45.99,71.04,0.38,4.4,158,2020-09-18,No,Lyon Botanical Labs
+PROD-0308,BTY-SKI-0308,PureGlow Botanical Clay Mask,Beauty & Personal Care,Skincare,PureGlow,5.39,14.49,62.8,0.5,4.3,15,2021-05-20,No,Milan Essence Group
+PROD-0309,BTY-HAI-0309,SilkRoot Matte Leave-In Conditioner v2,Beauty & Personal Care,Haircare,SilkRoot,8.14,24.99,67.43,0.62,4.9,13,2022-09-13,No,Lyon Botanical Labs
+PROD-0310,BTY-GRO-0310,VerveMen Gentle Post-Shave Lotion,Beauty & Personal Care,Grooming,VerveMen,20.03,61.0,67.16,0.54,4.3,151,2020-04-12,Yes,Seoul Derma Formulations
+PROD-0311,BTY-FRA-0311,SolisScent Revitalizing Travel Spray Set,Beauty & Personal Care,Fragrance,SolisScent,9.23,29.49,68.7,0.39,4.5,339,2022-05-18,No,Seoul Derma Formulations
+PROD-0312,BTY-SKI-0312,PureGlow Matte Eye Cream,Beauty & Personal Care,Skincare,PureGlow,5.3,13.99,62.12,0.62,4.5,264,2023-01-22,No,Seoul Derma Formulations
+PROD-0313,BTY-HAI-0313,BotaniHair Gentle Leave-In Conditioner,Beauty & Personal Care,Haircare,BotaniHair,3.66,12.99,71.82,0.19,3.7,74,2022-12-26,No,Lyon Botanical Labs
+PROD-0314,BTY-GRO-0314,BladeCraft Botanical Nail Care Kit,Beauty & Personal Care,Grooming,BladeCraft,46.3,147.99,68.71,0.78,4.4,21,2022-04-04,No,Seoul Derma Formulations
+PROD-0315,BTY-FRA-0315,VelvetMist Vitamin C Travel Spray Set,Beauty & Personal Care,Fragrance,VelvetMist,5.97,16.99,64.86,0.15,4.6,130,2023-01-04,No,Seoul Derma Formulations
+PROD-0316,BTY-SKI-0316,PureGlow Revitalizing Cleansing Balm,Beauty & Personal Care,Skincare,PureGlow,16.75,56.49,70.35,0.43,4.3,23,2023-06-21,No,Lyon Botanical Labs
+PROD-0317,BTY-HAI-0317,SilkRoot Deep-Clean Leave-In Conditioner,Beauty & Personal Care,Haircare,SilkRoot,28.55,78.99,63.86,0.5,4.4,23,2020-05-05,No,Milan Essence Group
+PROD-0318,BTY-GRO-0318,BladeCraft Hydrating Post-Shave Lotion,Beauty & Personal Care,Grooming,BladeCraft,5.71,16.49,65.37,0.24,4.3,39,2025-02-19,No,Milan Essence Group
+PROD-0319,BTY-FRA-0319,SolisScent Nourishing Travel Spray Set,Beauty & Personal Care,Fragrance,SolisScent,4.66,13.99,66.69,0.43,4.3,19,2023-03-31,No,Seoul Derma Formulations
+PROD-0320,BTY-SKI-0320,VerveSkin Gentle Daily Moisturizer,Beauty & Personal Care,Skincare,VerveSkin,51.46,137.0,62.44,0.47,4.4,22,2021-07-02,No,Seoul Derma Formulations
+PROD-0321,SPT-FIT-0321,IronCore Reinforced Jump Rope,Sports & Outdoors,Fitness,IronCore,138.25,285.99,51.66,8.43,3.8,58,2021-03-01,No,Taichung Cycle Works
+PROD-0322,SPT-CAM-0322,TrailPeak Insulated Headlamp 500lm,Sports & Outdoors,Camping & Hiking,TrailPeak,32.15,76.99,58.24,5.64,4.6,59,2021-03-18,No,Gothenburg Outdoor AB
+PROD-0323,SPT-CYC-0323,RoadPulse Compact LED Tail Light,Sports & Outdoors,Cycling,Generic / Unbranded,14.31,27.99,48.87,9.62,4.9,15,2022-07-13,No,Gothenburg Outdoor AB
+PROD-0324,SPT-HYD-0324,PureFlow Insulated Filter Bottle,Sports & Outdoors,Hydration,PureFlow,148.38,288.0,48.48,6.19,3.9,262,2025-05-24,No,Denver Alpine Manufacturing
+PROD-0325,SPT-FIT-0325,IronCore Carbon Resistance Band Set,Sports & Outdoors,Fitness,IronCore,126.22,292.99,56.92,8.27,4.2,937,2023-07-04,No,Gothenburg Outdoor AB
+PROD-0326,SPT-CAM-0326,SummitGear All-Weather Sleeping Bag,Sports & Outdoors,Camping & Hiking,SummitGear,45.49,94.99,52.11,4.25,4.5,231,2021-12-24,No,Gothenburg Outdoor AB
+PROD-0327,SPT-CYC-0327,TrailPeak Compact U-Lock,Sports & Outdoors,Cycling,TrailPeak,55.18,123.0,55.14,5.01,4.0,191,2023-12-05,No,Taichung Cycle Works
+PROD-0328,SPT-HYD-0328,PureFlow Carbon Filter Bottle,Sports & Outdoors,Hydration,PureFlow,27.82,64.99,57.19,0.72,3.7,51,2020-02-28,No,Denver Alpine Manufacturing
+PROD-0329,SPT-FIT-0329,FlexForm Carbon Jump Rope,Sports & Outdoors,Fitness,FlexForm,27.78,60.0,53.7,5.53,4.8,101,2023-01-21,No,Gothenburg Outdoor AB
+PROD-0330,SPT-CAM-0330,WildRidge Reflective Camp Stove,Sports & Outdoors,Camping & Hiking,WildRidge,161.75,361.99,55.32,10.93,4.4,409,2023-08-20,No,Denver Alpine Manufacturing
+PROD-0331,SPT-CYC-0331,RoadPulse Carbon Floor Pump,Sports & Outdoors,Cycling,RoadPulse,19.21,40.99,53.13,8.38,4.4,341,2020-12-13,No,Gothenburg Outdoor AB
+PROD-0332,SPT-HYD-0332,TrailPeak Adjustable Travel Tumbler,Sports & Outdoors,Hydration,TrailPeak,218.68,397.99,45.05,0.89,4.2,177,2024-09-04,No,Denver Alpine Manufacturing
+PROD-0333,SPT-FIT-0333,IronCore Reflective Foam Roller,Sports & Outdoors,Fitness,IronCore,70.07,150.99,53.59,10.33,4.2,21,2023-08-09,No,Denver Alpine Manufacturing
+PROD-0334,SPT-CAM-0334,WildRidge Adjustable Sleeping Bag,Sports & Outdoors,Camping & Hiking,WildRidge,36.77,72.99,49.62,3.26,4.2,625,2020-11-30,No,Denver Alpine Manufacturing
+PROD-0335,SPT-CYC-0335,RoadPulse Pro-Grip Bike Helmet,Sports & Outdoors,Cycling,RoadPulse,8.8,16.99,48.2,1.98,4.2,41,2024-01-28,No,Gothenburg Outdoor AB
+PROD-0336,SPT-HYD-0336,PureFlow Reinforced Soft Flask Pack,Sports & Outdoors,Hydration,PureFlow,52.59,127.99,58.91,3.61,3.9,15,2022-05-06,No,Denver Alpine Manufacturing
+PROD-0337,SPT-FIT-0337,FlexForm Heavy-Duty Foam Roller,Sports & Outdoors,Fitness,FlexForm,6.9,15.99,56.85,6.17,4.7,88,2021-02-24,No,Gothenburg Outdoor AB
+PROD-0338,SPT-CAM-0338,WildRidge Ultralight 2-Person Tent,Sports & Outdoors,Camping & Hiking,WildRidge,20.58,39.49,47.89,4.94,4.2,68,2021-03-23,No,Gothenburg Outdoor AB
+PROD-0339,SPT-CYC-0339,RoadPulse Compact Frame Bag,Sports & Outdoors,Cycling,RoadPulse,34.43,66.0,47.83,8.41,4.7,49,2020-12-22,No,Denver Alpine Manufacturing
+PROD-0340,SPT-HYD-0340,TrailPeak Insulated Water Bottle 32oz,Sports & Outdoors,Hydration,TrailPeak,73.67,165.0,55.35,4.25,4.9,48,2023-07-29,No,Gothenburg Outdoor AB
+PROD-0341,SPT-FIT-0341,AuraFit Compact Resistance Band Set,Sports & Outdoors,Fitness,AuraFit,8.96,17.99,50.19,5.95,4.2,268,2022-11-29,No,Gothenburg Outdoor AB
+PROD-0342,SPT-CAM-0342,TrailPeak Reflective Headlamp 500lm,Sports & Outdoors,Camping & Hiking,TrailPeak,44.68,80.99,44.83,6.5,4.3,351,2020-04-30,No,Denver Alpine Manufacturing
+PROD-0343,SPT-CYC-0343,TrailPeak All-Weather LED Tail Light,Sports & Outdoors,Cycling,TrailPeak,167.52,329.99,49.23,7.81,4.6,148,2025-01-13,No,Denver Alpine Manufacturing
+PROD-0344,SPT-HYD-0344,PureFlow Reinforced Travel Tumbler,Sports & Outdoors,Hydration,PureFlow,86.48,182.0,52.48,4.87,4.2,16,2022-02-08,No,Gothenburg Outdoor AB
+PROD-0345,SPT-FIT-0345,FlexForm Compact Yoga Mat 6mm,Sports & Outdoors,Fitness,FlexForm,18.15,37.0,50.95,1.42,3.8,70,2022-04-04,No,Taichung Cycle Works
+PROD-0346,SPT-CAM-0346,WildRidge Reflective Sleeping Bag,Sports & Outdoors,Camping & Hiking,WildRidge,85.2,153.99,44.67,6.93,4.2,50,2020-09-30,No,Gothenburg Outdoor AB
+PROD-0347,SPT-CYC-0347,RoadPulse Ultralight Floor Pump,Sports & Outdoors,Cycling,RoadPulse,127.0,282.99,55.12,10.43,4.9,360,2020-10-02,No,Denver Alpine Manufacturing
+PROD-0348,SPT-HYD-0348,TrailPeak Reflective Filter Bottle,Sports & Outdoors,Hydration,TrailPeak,29.14,70.99,58.95,3.49,4.4,28,2024-06-12,No,Denver Alpine Manufacturing
+PROD-0349,SPT-FIT-0349,FlexForm Ultralight Foam Roller,Sports & Outdoors,Fitness,FlexForm,7.65,15.99,52.16,6.97,3.9,20,2022-11-30,Yes,Denver Alpine Manufacturing
+PROD-0350,SPT-CAM-0350,TrailPeak Insulated Headlamp 500lm v2,Sports & Outdoors,Camping & Hiking,TrailPeak,16.51,35.0,52.83,7.08,4.9,58,2021-07-10,No,Taichung Cycle Works
+PROD-0351,SPT-CYC-0351,RoadPulse Insulated U-Lock,Sports & Outdoors,Cycling,RoadPulse,22.99,43.99,47.74,5.87,4.4,417,2021-12-23,No,Denver Alpine Manufacturing
+PROD-0352,SPT-HYD-0352,HydroPeak Pro-Grip Hydration Vest,Sports & Outdoors,Hydration,Generic / Unbranded,34.82,75.99,54.18,3.13,3.4,462,2023-11-02,No,Taichung Cycle Works
+PROD-0353,SPT-FIT-0353,AuraFit Adjustable Foam Roller,Sports & Outdoors,Fitness,AuraFit,11.72,24.0,51.17,8.3,3.8,110,2023-05-18,No,Taichung Cycle Works
+PROD-0354,SPT-CAM-0354,SummitGear Adjustable Camp Stove,Sports & Outdoors,Camping & Hiking,SummitGear,31.16,63.99,51.3,9.98,4.4,45,2020-08-31,No,Denver Alpine Manufacturing
+PROD-0355,SPT-CYC-0355,TrailPeak Carbon LED Tail Light,Sports & Outdoors,Cycling,TrailPeak,13.43,26.99,50.24,5.51,4.2,303,2024-07-07,No,Denver Alpine Manufacturing
+PROD-0356,SPT-HYD-0356,TrailPeak Ultralight Water Bottle 32oz,Sports & Outdoors,Hydration,TrailPeak,48.08,111.99,57.07,6.79,4.2,22,2023-08-21,No,Denver Alpine Manufacturing
+PROD-0357,SPT-FIT-0357,FlexForm Reflective Yoga Mat 6mm,Sports & Outdoors,Fitness,FlexForm,7.98,16.99,53.03,4.06,4.8,83,2022-11-17,No,Denver Alpine Manufacturing
+PROD-0358,SPT-CAM-0358,WildRidge Compact Camp Stove,Sports & Outdoors,Camping & Hiking,WildRidge,7.94,17.99,55.86,8.09,4.2,123,2020-07-14,No,Gothenburg Outdoor AB
+PROD-0359,SPT-CYC-0359,VeloEdge Insulated Bike Helmet,Sports & Outdoors,Cycling,VeloEdge,58.22,127.99,54.51,4.39,4.8,62,2022-05-11,No,Gothenburg Outdoor AB
+PROD-0360,SPT-HYD-0360,TrailPeak Insulated Soft Flask Pack,Sports & Outdoors,Hydration,TrailPeak,31.62,64.99,51.35,0.43,3.9,335,2023-10-01,No,Taichung Cycle Works
+PROD-0361,SPT-FIT-0361,IronCore Pro-Grip Jump Rope,Sports & Outdoors,Fitness,IronCore,57.81,114.99,49.73,8.96,4.4,64,2021-08-19,No,Taichung Cycle Works
+PROD-0362,SPT-CAM-0362,SummitGear Heavy-Duty 2-Person Tent,Sports & Outdoors,Camping & Hiking,SummitGear,34.09,78.99,56.84,8.68,3.7,437,2025-06-25,No,Gothenburg Outdoor AB
+PROD-0363,SPT-CYC-0363,TrailPeak Reflective U-Lock,Sports & Outdoors,Cycling,TrailPeak,91.37,219.49,58.37,3.34,3.7,24,2023-07-01,No,Denver Alpine Manufacturing
+PROD-0364,SPT-HYD-0364,TrailPeak Compact Travel Tumbler,Sports & Outdoors,Hydration,TrailPeak,62.11,144.99,57.16,0.55,3.7,648,2024-04-30,No,Gothenburg Outdoor AB
+PROD-0365,SPT-FIT-0365,AuraFit Compact Yoga Mat 6mm,Sports & Outdoors,Fitness,AuraFit,83.21,151.0,44.89,5.07,4.2,408,2020-07-11,No,Taichung Cycle Works
+PROD-0366,SPT-CAM-0366,SummitGear All-Weather Camp Stove,Sports & Outdoors,Camping & Hiking,SummitGear,196.81,369.99,46.81,0.82,4.8,111,2022-03-14,No,Gothenburg Outdoor AB
+PROD-0367,SPT-CYC-0367,RoadPulse Reinforced U-Lock,Sports & Outdoors,Cycling,RoadPulse,12.07,27.49,56.09,8.02,4.2,449,2024-10-05,No,Denver Alpine Manufacturing
+PROD-0368,SPT-HYD-0368,TrailPeak Compact Filter Bottle,Sports & Outdoors,Hydration,TrailPeak,87.65,180.99,51.57,6.61,4.9,96,2020-10-21,No,Taichung Cycle Works
+PROD-0369,SPT-FIT-0369,FlexForm Compact Resistance Band Set,Sports & Outdoors,Fitness,FlexForm,18.33,32.99,44.44,0.29,3.6,264,2021-09-08,Yes,Taichung Cycle Works
+PROD-0370,SPT-CAM-0370,WildRidge Adjustable Headlamp 500lm,Sports & Outdoors,Camping & Hiking,WildRidge,14.07,30.99,54.6,6.35,4.5,150,2024-03-28,No,Taichung Cycle Works
+PROD-0371,SPT-CYC-0371,TrailPeak Reflective LED Tail Light,Sports & Outdoors,Cycling,TrailPeak,17.11,36.99,53.74,9.79,4.8,109,2023-01-24,No,Taichung Cycle Works
+PROD-0372,SPT-HYD-0372,TrailPeak Reflective Filter Bottle v2,Sports & Outdoors,Hydration,TrailPeak,55.16,116.0,52.45,10.46,4.1,50,2020-07-24,No,Taichung Cycle Works
+PROD-0373,SPT-FIT-0373,AuraFit Reinforced Yoga Mat 6mm,Sports & Outdoors,Fitness,AuraFit,9.73,22.99,57.68,5.64,4.5,29,2024-10-21,No,Denver Alpine Manufacturing
+PROD-0374,SPT-CAM-0374,WildRidge Heavy-Duty Trekking Poles,Sports & Outdoors,Camping & Hiking,WildRidge,151.94,298.99,49.18,2.26,4.4,85,2022-02-03,No,Gothenburg Outdoor AB
+PROD-0375,SPT-CYC-0375,TrailPeak Reflective Floor Pump,Sports & Outdoors,Cycling,TrailPeak,48.68,110.99,56.14,1.71,3.5,24,2023-01-24,No,Gothenburg Outdoor AB
+PROD-0376,SPT-HYD-0376,TrailPeak Insulated Filter Bottle,Sports & Outdoors,Hydration,TrailPeak,92.24,197.99,53.41,5.57,4.2,13,2024-02-04,No,Taichung Cycle Works
+PROD-0377,SPT-FIT-0377,FlexForm Adjustable Foam Roller,Sports & Outdoors,Fitness,FlexForm,90.16,206.99,56.44,2.95,4.9,153,2022-05-11,No,Denver Alpine Manufacturing
+PROD-0378,SPT-CAM-0378,WildRidge All-Weather 2-Person Tent,Sports & Outdoors,Camping & Hiking,WildRidge,168.06,368.49,54.39,10.0,4.7,155,2024-09-15,No,Gothenburg Outdoor AB
+PROD-0379,SPT-CYC-0379,VeloEdge Insulated Frame Bag,Sports & Outdoors,Cycling,VeloEdge,11.02,20.99,47.5,4.71,4.3,33,2022-11-17,No,Denver Alpine Manufacturing
+PROD-0380,SPT-HYD-0380,PureFlow Ultralight Water Bottle 32oz,Sports & Outdoors,Hydration,PureFlow,29.99,63.49,52.76,1.54,3.7,31,2021-11-08,No,Taichung Cycle Works
+PROD-0381,BKS-NOT-0381,PaperMint Daily Goal Tracker,Books & Stationery,Notebooks & Planners,PaperMint,5.93,12.99,54.35,0.96,4.8,107,2023-01-06,No,Kyoto Paper Co.
+PROD-0382,BKS-ART-0382,InkCraft Essential Brush Marker Set,Books & Stationery,Art & Design,InkCraft,5.08,11.99,57.63,0.94,4.4,93,2024-12-07,No,Dublin Press House
+PROD-0383,BKS-BOO-0383,NorthStar Press Archival Modern Architecture,Books & Stationery,Books & Guides,NorthStar Press,8.64,19.99,56.78,0.43,3.9,18,2023-04-22,No,Kyoto Paper Co.
+PROD-0384,BKS-DES-0384,PaperMint Leatherette Brass Pen Holder,Books & Stationery,Desk Supplies,PaperMint,4.66,11.0,57.64,0.89,4.9,15,2021-04-16,No,Munich Print & Bindery
+PROD-0385,BKS-NOT-0385,GridStudio Daily Goal Tracker,Books & Stationery,Notebooks & Planners,GridStudio,5.18,13.99,62.97,0.35,4.8,96,2022-04-24,No,Kyoto Paper Co.
+PROD-0386,BKS-ART-0386,ChromaFlow Dot-Grid Fineliner Pack,Books & Stationery,Art & Design,ChromaFlow,17.3,37.0,53.24,1.25,4.1,20,2023-11-20,No,Dublin Press House
+PROD-0387,BKS-BOO-0387,NorthStar Press Essential Culinary Guide,Books & Stationery,Books & Guides,NorthStar Press,9.69,22.0,55.95,0.3,4.3,609,2021-12-28,No,Dublin Press House
+PROD-0388,BKS-DES-0388,PaperMint Illustrated Sticky Note Set,Books & Stationery,Desk Supplies,PaperMint,19.29,40.0,51.78,0.19,3.8,18,2024-01-23,No,Dublin Press House
+PROD-0389,BKS-NOT-0389,InkCraft Pocket Lay-Flat Notebook,Books & Stationery,Notebooks & Planners,InkCraft,16.3,40.49,59.74,1.32,3.9,883,2024-03-29,No,Kyoto Paper Co.
+PROD-0390,BKS-ART-0390,ChromaFlow Essential Brush Marker Set,Books & Stationery,Art & Design,ChromaFlow,5.6,12.99,56.89,0.57,4.1,44,2023-09-03,No,Dublin Press House
+PROD-0391,BKS-BOO-0391,CraftPress Dot-Grid Travel Atlas,Books & Stationery,Books & Guides,CraftPress,7.12,16.99,58.09,1.05,4.3,218,2020-07-10,Yes,Kyoto Paper Co.
+PROD-0392,BKS-DES-0392,TidyDesk Weekly Fountain Pen,Books & Stationery,Desk Supplies,TidyDesk,8.58,18.99,54.82,1.0,3.8,138,2025-03-25,No,Dublin Press House
+PROD-0393,BKS-NOT-0393,InkCraft Essential Lay-Flat Notebook,Books & Stationery,Notebooks & Planners,InkCraft,4.62,11.49,59.79,0.28,4.4,119,2021-12-29,No,Kyoto Paper Co.
+PROD-0394,BKS-ART-0394,AtelierPad Leatherette Calligraphy Kit,Books & Stationery,Art & Design,AtelierPad,7.27,16.99,57.21,1.03,3.7,57,2021-10-31,Yes,Munich Print & Bindery
+PROD-0395,BKS-BOO-0395,NorthStar Press Weekly Data Design Handbook,Books & Stationery,Books & Guides,NorthStar Press,6.62,13.49,50.93,1.45,4.4,506,2021-06-13,No,Kyoto Paper Co.
+PROD-0396,BKS-DES-0396,TidyDesk Weekly Bookend Pair,Books & Stationery,Desk Supplies,TidyDesk,5.96,12.49,52.28,0.94,3.9,416,2020-02-15,No,Munich Print & Bindery
+PROD-0397,BKS-NOT-0397,InkCraft Hardcover Journal A5,Books & Stationery,Notebooks & Planners,InkCraft,8.62,23.99,64.07,1.04,4.9,172,2020-05-06,No,Kyoto Paper Co.
+PROD-0398,BKS-ART-0398,InkCraft Weekly Drawing Pad,Books & Stationery,Art & Design,InkCraft,8.49,18.99,55.29,1.04,4.0,220,2024-05-06,No,Munich Print & Bindery
+PROD-0399,BKS-BOO-0399,InsightBooks Dot-Grid Data Design Handbook,Books & Stationery,Books & Guides,InsightBooks,11.8,27.99,57.84,0.94,4.5,540,2020-04-27,No,Kyoto Paper Co.
+PROD-0400,BKS-DES-0400,PaperMint Pocket Brass Pen Holder,Books & Stationery,Desk Supplies,PaperMint,5.23,13.99,62.62,0.21,4.9,42,2020-06-15,No,Dublin Press House
+PROD-0401,BKS-NOT-0401,InkCraft Hardcover Lay-Flat Notebook,Books & Stationery,Notebooks & Planners,InkCraft,13.9,27.99,50.34,1.13,4.2,942,2020-04-23,No,Munich Print & Bindery
+PROD-0402,BKS-ART-0402,InkCraft Weekly Drawing Pad v2,Books & Stationery,Art & Design,InkCraft,8.33,17.0,51.0,0.15,4.9,40,2020-07-07,No,Munich Print & Bindery
+PROD-0403,BKS-BOO-0403,InsightBooks Weekly Travel Atlas,Books & Stationery,Books & Guides,InsightBooks,21.74,46.49,53.24,0.53,4.0,32,2024-07-20,No,Dublin Press House
+PROD-0404,BKS-DES-0404,TidyDesk Leatherette Fountain Pen,Books & Stationery,Desk Supplies,TidyDesk,3.57,9.49,62.38,0.2,4.7,14,2021-07-09,No,Dublin Press House
+PROD-0405,BKS-NOT-0405,PaperMint Illustrated Lay-Flat Notebook,Books & Stationery,Notebooks & Planners,PaperMint,11.83,24.0,50.71,0.24,4.9,29,2020-12-05,No,Munich Print & Bindery
+PROD-0406,BKS-ART-0406,AtelierPad Daily Watercolor Set,Books & Stationery,Art & Design,AtelierPad,3.37,8.49,60.31,0.3,4.2,185,2021-01-09,No,Kyoto Paper Co.
+PROD-0407,BKS-BOO-0407,CraftPress Weekly Culinary Guide,Books & Stationery,Books & Guides,CraftPress,12.6,29.99,57.99,0.94,4.0,156,2025-01-14,No,Kyoto Paper Co.
+PROD-0408,BKS-DES-0408,TidyDesk Refillable Desk Mat Felt,Books & Stationery,Desk Supplies,Generic / Unbranded,13.67,32.0,57.28,0.85,4.2,174,2024-08-28,No,Munich Print & Bindery
+PROD-0409,BKS-NOT-0409,GridStudio Illustrated Sketch Diary,Books & Stationery,Notebooks & Planners,GridStudio,3.99,8.99,55.62,1.08,4.6,911,2021-06-16,No,Munich Print & Bindery
+PROD-0410,BKS-ART-0410,AtelierPad Dot-Grid Drawing Pad,Books & Stationery,Art & Design,AtelierPad,4.04,11.49,64.84,1.11,4.5,15,2021-12-07,No,Munich Print & Bindery
+PROD-0411,BKS-BOO-0411,CraftPress Archival Culinary Guide,Books & Stationery,Books & Guides,CraftPress,17.16,41.49,58.64,0.96,4.9,30,2023-12-03,No,Dublin Press House
+PROD-0412,BKS-DES-0412,TidyDesk Daily Desk Mat Felt,Books & Stationery,Desk Supplies,TidyDesk,3.25,8.99,63.85,0.58,4.6,97,2025-06-13,No,Munich Print & Bindery
+PROD-0413,BKS-NOT-0413,PaperMint Dot-Grid Goal Tracker,Books & Stationery,Notebooks & Planners,PaperMint,11.55,29.99,61.49,1.14,4.3,511,2023-03-12,No,Munich Print & Bindery
+PROD-0414,BKS-ART-0414,ChromaFlow Daily Calligraphy Kit,Books & Stationery,Art & Design,ChromaFlow,17.88,48.99,63.5,0.88,4.3,278,2024-10-21,No,Kyoto Paper Co.
+PROD-0415,BKS-BOO-0415,InsightBooks Daily Culinary Guide,Books & Stationery,Books & Guides,InsightBooks,16.1,39.99,59.74,1.11,4.4,67,2020-05-26,No,Dublin Press House
+PROD-0416,BKS-DES-0416,PaperMint Pocket Desk Mat Felt,Books & Stationery,Desk Supplies,PaperMint,5.82,11.99,51.46,1.47,4.3,894,2022-12-08,No,Dublin Press House
+PROD-0417,BKS-NOT-0417,InkCraft Archival Lay-Flat Notebook,Books & Stationery,Notebooks & Planners,InkCraft,15.57,34.99,55.5,1.19,4.5,262,2022-09-08,No,Kyoto Paper Co.
+PROD-0418,BKS-ART-0418,AtelierPad Dot-Grid Brush Marker Set,Books & Stationery,Art & Design,AtelierPad,4.67,10.0,53.3,1.35,3.5,15,2024-04-17,No,Munich Print & Bindery
+PROD-0419,BKS-BOO-0419,InsightBooks Dot-Grid Mindful Living,Books & Stationery,Books & Guides,InsightBooks,15.18,38.99,61.07,0.18,4.3,60,2022-01-03,No,Kyoto Paper Co.
+PROD-0420,BKS-DES-0420,PaperMint Illustrated Fountain Pen,Books & Stationery,Desk Supplies,PaperMint,23.02,61.49,62.56,1.17,3.4,53,2020-03-29,No,Dublin Press House
+PROD-0421,BKS-NOT-0421,GridStudio Daily Productivity Planner,Books & Stationery,Notebooks & Planners,GridStudio,4.85,10.49,53.77,0.62,4.1,79,2022-09-29,No,Munich Print & Bindery
+PROD-0422,BKS-ART-0422,AtelierPad Dot-Grid Drawing Pad v2,Books & Stationery,Art & Design,AtelierPad,22.72,54.99,58.68,1.29,3.8,413,2021-05-28,No,Dublin Press House
+PROD-0423,BKS-BOO-0423,NorthStar Press Pocket Data Design Handbook,Books & Stationery,Books & Guides,NorthStar Press,9.04,19.49,53.62,0.35,4.3,415,2021-04-03,No,Kyoto Paper Co.
+PROD-0424,BKS-DES-0424,InkCraft Pocket Fountain Pen,Books & Stationery,Desk Supplies,InkCraft,21.25,43.99,51.69,0.71,4.7,101,2020-02-23,No,Munich Print & Bindery
+PROD-0425,BKS-NOT-0425,GridStudio Refillable Goal Tracker,Books & Stationery,Notebooks & Planners,GridStudio,6.4,14.49,55.83,1.36,3.3,716,2023-07-27,No,Munich Print & Bindery
+PROD-0426,TOY-BOA-0426,KiddoPlay Collector Chess Set,Toys & Games,Board Games,KiddoPlay,21.01,46.99,55.29,0.27,3.6,168,2022-09-11,No,Shenzhen PlayTech
+PROD-0427,TOY-STE-0427,BrickLab Deluxe Circuit Explorer,Toys & Games,STEM & Building,BrickLab,9.21,20.0,53.95,2.25,4.2,36,2020-12-05,No,Nuremberg Toy Works
+PROD-0428,TOY-PUZ-0428,VistaPuzzle Collector Mystery Puzzle,Toys & Games,Puzzles,VistaPuzzle,15.41,31.49,51.06,2.24,3.6,28,2020-07-04,No,Nuremberg Toy Works
+PROD-0429,TOY-KID-0429,KiddoPlay Wooden Plush Bear,Toys & Games,Kids Play,KiddoPlay,21.88,47.99,54.41,2.72,4.5,108,2022-03-31,No,Nuremberg Toy Works
+PROD-0430,TOY-BOA-0430,KiddoPlay Junior Adventure Board Game,Toys & Games,Board Games,KiddoPlay,51.09,99.99,48.9,2.46,4.9,390,2020-06-07,No,Shenzhen PlayTech
+PROD-0431,TOY-STE-0431,BrickLab Collector Circuit Explorer,Toys & Games,STEM & Building,BrickLab,39.52,87.99,55.09,0.6,4.4,82,2020-06-03,No,Shenzhen PlayTech
+PROD-0432,TOY-PUZ-0432,TableTopia Family Botanical Puzzle,Toys & Games,Puzzles,TableTopia,29.49,60.99,51.65,2.23,4.6,520,2025-06-04,No,Nuremberg Toy Works
+PROD-0433,TOY-KID-0433,KiddoPlay Creative Plush Bear,Toys & Games,Kids Play,KiddoPlay,42.98,94.0,54.28,1.27,4.9,202,2022-05-07,No,Nuremberg Toy Works
+PROD-0434,TOY-BOA-0434,KiddoPlay Creative Tile Game,Toys & Games,Board Games,KiddoPlay,6.9,16.99,59.39,1.79,4.9,23,2022-09-16,No,Nuremberg Toy Works
+PROD-0435,TOY-STE-0435,KiddoPlay Creative Geo Tiles,Toys & Games,STEM & Building,KiddoPlay,34.75,80.0,56.56,1.91,4.4,251,2022-02-17,No,Nuremberg Toy Works
+PROD-0436,TOY-PUZ-0436,VistaPuzzle Educational Landscape Puzzle,Toys & Games,Puzzles,VistaPuzzle,5.63,12.49,54.92,2.33,4.3,78,2023-09-17,No,Shenzhen PlayTech
+PROD-0437,TOY-KID-0437,SoftPaws 1000-Piece Art Easel,Toys & Games,Kids Play,SoftPaws,19.52,43.99,55.63,0.98,3.5,55,2023-04-15,No,Shenzhen PlayTech
+PROD-0438,TOY-BOA-0438,KiddoPlay Family Chess Set,Toys & Games,Board Games,KiddoPlay,8.71,19.49,55.31,2.12,4.7,97,2022-10-22,No,Nuremberg Toy Works
+PROD-0439,TOY-STE-0439,KiddoPlay 1000-Piece Block Set,Toys & Games,STEM & Building,KiddoPlay,6.31,14.0,54.93,0.37,4.3,230,2020-09-26,No,Shenzhen PlayTech
+PROD-0440,TOY-PUZ-0440,VistaPuzzle Wooden Landscape Puzzle,Toys & Games,Puzzles,VistaPuzzle,10.85,22.49,51.76,1.34,4.4,19,2021-09-10,No,Nuremberg Toy Works
+PROD-0441,TOY-KID-0441,WonderNest Junior Story Dice,Toys & Games,Kids Play,WonderNest,7.64,18.99,59.77,2.69,4.1,124,2022-12-30,No,Gdansk Wooden Crafts
+PROD-0442,TOY-BOA-0442,TableTopia Creative Trivia Edition,Toys & Games,Board Games,TableTopia,5.26,12.99,59.51,1.41,3.5,15,2021-04-01,No,Nuremberg Toy Works
+PROD-0443,TOY-STE-0443,BrickLab Deluxe Geo Tiles,Toys & Games,STEM & Building,BrickLab,4.67,12.0,61.08,0.6,4.9,28,2021-07-12,No,Gdansk Wooden Crafts
+PROD-0444,TOY-PUZ-0444,PieceCraft Family Botanical Puzzle,Toys & Games,Puzzles,PieceCraft,47.87,109.99,56.48,1.13,4.2,120,2021-06-06,No,Shenzhen PlayTech
+PROD-0445,TOY-KID-0445,WonderNest Junior Play Kitchen Set,Toys & Games,Kids Play,WonderNest,12.79,26.99,52.61,0.9,4.9,31,2021-11-30,Yes,Gdansk Wooden Crafts
+PROD-0446,TOY-BOA-0446,KiddoPlay Collector Card Game,Toys & Games,Board Games,KiddoPlay,13.47,31.99,57.89,0.4,4.4,17,2022-07-28,No,Shenzhen PlayTech
+PROD-0447,TOY-STE-0447,KiddoPlay Junior Geo Tiles,Toys & Games,STEM & Building,KiddoPlay,34.13,67.0,49.06,2.35,3.0,189,2021-05-13,No,Shenzhen PlayTech
+PROD-0448,TOY-PUZ-0448,PieceCraft Creative 3D Globe Puzzle,Toys & Games,Puzzles,PieceCraft,57.29,134.99,57.56,0.47,4.9,82,2020-11-14,No,Gdansk Wooden Crafts
+PROD-0449,TOY-KID-0449,SoftPaws Educational Story Dice,Toys & Games,Kids Play,SoftPaws,13.29,28.0,52.54,1.37,4.5,36,2022-07-07,No,Shenzhen PlayTech
+PROD-0450,TOY-BOA-0450,DiceForge 1000-Piece Tile Game,Toys & Games,Board Games,DiceForge,46.63,113.49,58.91,1.43,4.5,36,2023-09-24,No,Nuremberg Toy Works
+PROD-0451,TOY-STE-0451,KiddoPlay Wooden Solar Rover Kit,Toys & Games,STEM & Building,KiddoPlay,27.95,54.99,49.17,1.17,4.8,815,2023-03-09,No,Gdansk Wooden Crafts
+PROD-0452,TOY-PUZ-0452,VistaPuzzle Collector Mystery Puzzle v2,Toys & Games,Puzzles,VistaPuzzle,9.67,24.99,61.3,1.32,4.8,458,2022-11-29,No,Nuremberg Toy Works
+PROD-0453,TOY-KID-0453,WonderNest Family Play Kitchen Set,Toys & Games,Kids Play,WonderNest,57.14,127.99,55.36,1.65,4.2,172,2022-06-23,No,Nuremberg Toy Works
+PROD-0454,TOY-BOA-0454,DiceForge Magnetic Card Game,Toys & Games,Board Games,DiceForge,40.58,97.99,58.59,1.42,4.1,467,2023-01-29,No,Gdansk Wooden Crafts
+PROD-0455,TOY-STE-0455,BrickLab Wooden Geo Tiles,Toys & Games,STEM & Building,BrickLab,26.21,67.99,61.45,0.74,4.8,91,2023-10-25,No,Gdansk Wooden Crafts
+PROD-0456,TOY-PUZ-0456,PieceCraft Wooden Botanical Puzzle,Toys & Games,Puzzles,PieceCraft,16.91,39.49,57.18,0.61,4.4,13,2020-07-24,No,Nuremberg Toy Works
+PROD-0457,TOY-KID-0457,SoftPaws Strategy Art Easel,Toys & Games,Kids Play,SoftPaws,9.69,22.49,56.91,2.72,4.5,461,2021-05-13,No,Gdansk Wooden Crafts
+PROD-0458,TOY-BOA-0458,TableTopia 1000-Piece Card Game,Toys & Games,Board Games,TableTopia,17.21,37.99,54.7,1.2,4.1,513,2022-06-03,Yes,Shenzhen PlayTech
+PROD-0459,TOY-STE-0459,BrickLab Creative Circuit Explorer,Toys & Games,STEM & Building,BrickLab,20.75,47.0,55.85,1.85,4.9,81,2022-10-08,No,Gdansk Wooden Crafts
+PROD-0460,TOY-PUZ-0460,PieceCraft Family City Map Puzzle,Toys & Games,Puzzles,PieceCraft,11.8,30.0,60.67,0.74,4.0,15,2020-01-20,No,Gdansk Wooden Crafts
+PROD-0461,TOY-KID-0461,KiddoPlay Junior Story Dice,Toys & Games,Kids Play,KiddoPlay,23.09,47.99,51.89,0.69,3.9,31,2023-03-13,No,Nuremberg Toy Works
+PROD-0462,TOY-BOA-0462,TableTopia Wooden Chess Set,Toys & Games,Board Games,TableTopia,60.27,124.99,51.78,2.64,4.5,183,2022-02-22,No,Gdansk Wooden Crafts
+PROD-0463,TOY-STE-0463,KiddoPlay Educational Block Set,Toys & Games,STEM & Building,KiddoPlay,7.68,14.99,48.77,0.82,3.8,14,2020-03-22,No,Nuremberg Toy Works
+PROD-0464,TOY-PUZ-0464,VistaPuzzle Collector Botanical Puzzle,Toys & Games,Puzzles,VistaPuzzle,58.0,119.99,51.66,1.34,4.9,58,2024-02-09,No,Shenzhen PlayTech
+PROD-0465,TOY-KID-0465,SoftPaws Family Play Kitchen Set,Toys & Games,Kids Play,SoftPaws,25.44,50.0,49.12,0.23,4.1,493,2021-04-01,No,Shenzhen PlayTech
+PROD-0466,PET-COM-0466,TailCraft Interactive Sofa Blanket,Pet Supplies,Comfort & Beds,TailCraft,14.05,34.99,59.85,4.35,4.6,61,2023-05-16,Yes,Suzhou PawCare Ltd.
+PROD-0467,PET-FEE-0467,PureBowl Durable Water Fountain,Pet Supplies,Feeding,PureBowl,21.96,47.99,54.24,2.37,4.1,29,2023-03-21,Yes,Suzhou PawCare Ltd.
+PROD-0468,PET-WAL-0468,TrailPaws Breathable Rope Leash,Pet Supplies,Walk & Travel,TrailPaws,15.6,37.0,57.84,0.57,4.9,45,2023-05-12,No,Portland Pet Goods
+PROD-0469,PET-PLA-0469,CozyPaws Ceramic Slicker Brush,Pet Supplies,Play & Groom,CozyPaws,9.08,20.99,56.74,4.77,4.3,55,2023-01-07,No,Portland Pet Goods
+PROD-0470,PET-COM-0470,TailCraft Breathable Sofa Blanket,Pet Supplies,Comfort & Beds,TailCraft,22.32,47.99,53.49,2.36,4.6,75,2024-03-17,No,Brno Textile Pets
+PROD-0471,PET-FEE-0471,PetHaven Interactive Travel Bowl,Pet Supplies,Feeding,PetHaven,28.74,76.0,62.18,2.64,4.3,33,2020-05-30,No,Portland Pet Goods
+PROD-0472,PET-WAL-0472,TailCraft No-Pull ID Collar,Pet Supplies,Walk & Travel,TailCraft,16.69,47.49,64.86,1.77,4.1,85,2024-12-09,No,Portland Pet Goods
+PROD-0473,PET-PLA-0473,FurGlow Orthopedic Grooming Glove,Pet Supplies,Play & Groom,FurGlow,25.94,56.49,54.08,3.88,4.3,481,2021-03-09,No,Brno Textile Pets
+PROD-0474,PET-COM-0474,PetHaven Interactive Dog Bed Medium,Pet Supplies,Comfort & Beds,PetHaven,49.45,129.49,61.81,5.07,4.7,15,2022-05-28,No,Suzhou PawCare Ltd.
+PROD-0475,PET-FEE-0475,PetHaven Automatic Smart Feeder,Pet Supplies,Feeding,PetHaven,17.79,46.49,61.73,1.9,4.1,194,2020-06-30,No,Portland Pet Goods
+PROD-0476,PET-WAL-0476,PetHaven Interactive Harness,Pet Supplies,Walk & Travel,PetHaven,5.37,14.99,64.18,1.91,4.3,120,2020-03-19,No,Portland Pet Goods
+PROD-0477,PET-PLA-0477,TailCraft Washable Cat Scratcher,Pet Supplies,Play & Groom,TailCraft,7.63,19.99,61.83,1.38,4.4,350,2022-07-26,No,Suzhou PawCare Ltd.
+PROD-0478,PET-COM-0478,CozyPaws Washable Cooling Mat,Pet Supplies,Comfort & Beds,CozyPaws,41.52,94.0,55.83,0.34,4.1,64,2023-08-25,No,Brno Textile Pets
+PROD-0479,PET-FEE-0479,PureBowl Interactive Smart Feeder,Pet Supplies,Feeding,PureBowl,6.17,14.99,58.84,1.8,4.4,34,2023-02-21,No,Suzhou PawCare Ltd.
+PROD-0480,PET-WAL-0480,PetHaven Durable Harness,Pet Supplies,Walk & Travel,PetHaven,8.9,23.99,62.9,3.43,4.9,166,2021-07-13,No,Suzhou PawCare Ltd.
+PROD-0481,PET-PLA-0481,CozyPaws Breathable Slicker Brush,Pet Supplies,Play & Groom,CozyPaws,6.21,16.99,63.45,0.44,4.5,65,2021-02-17,No,Brno Textile Pets
+PROD-0482,PET-COM-0482,PetHaven Orthopedic Pet Crate Pad,Pet Supplies,Comfort & Beds,PetHaven,4.4,11.99,63.3,1.23,4.4,86,2025-01-03,No,Suzhou PawCare Ltd.
+PROD-0483,PET-FEE-0483,PetHaven Ceramic Travel Bowl,Pet Supplies,Feeding,PetHaven,27.41,64.99,57.82,2.64,4.9,127,2023-01-22,No,Brno Textile Pets
+PROD-0484,PET-WAL-0484,TailCraft Washable Carrier Backpack,Pet Supplies,Walk & Travel,TailCraft,4.82,13.0,62.92,5.11,4.5,334,2020-11-12,No,Brno Textile Pets
+PROD-0485,PET-PLA-0485,CozyPaws Breathable Rope Toy Pack,Pet Supplies,Play & Groom,CozyPaws,4.25,11.0,61.36,2.37,4.5,53,2020-02-19,No,Portland Pet Goods
+PROD-0486,PET-COM-0486,CozyPaws Breathable Dog Bed Medium,Pet Supplies,Comfort & Beds,CozyPaws,53.65,120.99,55.66,1.14,3.4,35,2024-06-06,Yes,Brno Textile Pets
+PROD-0487,PET-FEE-0487,PureBowl Orthopedic Elevated Bowl Set,Pet Supplies,Feeding,PureBowl,43.29,90.99,52.42,0.56,4.1,245,2022-06-12,No,Suzhou PawCare Ltd.
+PROD-0488,PET-WAL-0488,TailCraft Reflective Rope Leash,Pet Supplies,Walk & Travel,TailCraft,10.83,24.99,56.66,4.99,4.9,258,2025-03-25,No,Portland Pet Goods
+PROD-0489,PET-PLA-0489,CozyPaws Breathable Slicker Brush v2,Pet Supplies,Play & Groom,CozyPaws,13.21,29.99,55.95,1.27,4.5,308,2021-09-14,No,Suzhou PawCare Ltd.
+PROD-0490,PET-COM-0490,CozyPaws No-Pull Cooling Mat,Pet Supplies,Comfort & Beds,CozyPaws,5.33,12.99,58.97,4.38,4.9,943,2024-02-16,No,Brno Textile Pets
+PROD-0491,PET-FEE-0491,SmartPet Reflective Elevated Bowl Set,Pet Supplies,Feeding,SmartPet,19.74,41.99,52.99,4.03,4.1,145,2022-10-16,No,Suzhou PawCare Ltd.
+PROD-0492,PET-WAL-0492,TrailPaws Breathable Rope Leash v2,Pet Supplies,Walk & Travel,TrailPaws,39.06,113.49,65.58,4.08,3.9,178,2020-07-28,No,Suzhou PawCare Ltd.
+PROD-0493,PET-PLA-0493,TailCraft Slow-Feed Rope Toy Pack,Pet Supplies,Play & Groom,TailCraft,41.94,105.99,60.43,0.94,4.3,84,2021-05-05,No,Brno Textile Pets
+PROD-0494,PET-COM-0494,PetHaven Slow-Feed Sofa Blanket,Pet Supplies,Comfort & Beds,PetHaven,10.42,27.99,62.77,2.55,4.6,65,2021-04-21,No,Suzhou PawCare Ltd.
+PROD-0495,PET-FEE-0495,PureBowl Reflective Elevated Bowl Set,Pet Supplies,Feeding,PureBowl,11.36,24.99,54.54,3.45,4.9,366,2023-02-23,Yes,Portland Pet Goods
+PROD-0496,PET-WAL-0496,TrailPaws Automatic Harness,Pet Supplies,Walk & Travel,TrailPaws,20.98,52.99,60.41,4.15,3.5,61,2021-11-01,No,Brno Textile Pets
+PROD-0497,PET-PLA-0497,TailCraft Automatic Cat Scratcher,Pet Supplies,Play & Groom,TailCraft,49.2,125.99,60.95,1.69,3.4,821,2020-04-13,No,Portland Pet Goods
+PROD-0498,PET-COM-0498,CozyPaws Washable Cooling Mat v2,Pet Supplies,Comfort & Beds,CozyPaws,12.44,35.0,64.46,2.99,4.7,300,2020-02-08,No,Suzhou PawCare Ltd.
+PROD-0499,PET-FEE-0499,SmartPet Breathable Treat Jar,Pet Supplies,Feeding,SmartPet,14.65,34.49,57.52,1.07,4.0,24,2021-02-08,No,Suzhou PawCare Ltd.
+PROD-0500,PET-WAL-0500,TailCraft Durable Harness,Pet Supplies,Walk & Travel,TailCraft,25.81,61.99,58.36,1.55,4.9,238,2023-11-16,No,Suzhou PawCare Ltd.

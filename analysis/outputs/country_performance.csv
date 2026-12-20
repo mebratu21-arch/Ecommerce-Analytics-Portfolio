@@ -1,0 +1,26 @@
+country_code,country_name,region,orders,net_collected_usd,refunds_usd,cancelled,cancel_rate_pct
+US,United States,North America,5044,1776249.33,250980.45,351,6.96
+GB,United Kingdom,Europe,2130,863097.95,93345.34,142,6.67
+DE,Germany,Europe,1458,581686.47,65226.78,106,7.27
+CA,Canada,North America,1423,532434.15,77165.48,95,6.68
+FR,France,Europe,1055,413655.98,54443.47,78,7.39
+AU,Australia,Asia-Pacific,1131,405080.79,45926.799999999996,63,5.57
+JP,Japan,Asia-Pacific,785,278989.68,42306.229999999996,52,6.62
+NL,Netherlands,Europe,651,263844.48,32002.329999999998,44,6.76
+IT,Italy,Europe,605,248677.64,36945.68,44,7.27
+IN,India,Asia-Pacific,661,245240.47,32449.93,46,6.96
+KR,South Korea,Asia-Pacific,563,211094.33,16936.28,26,4.62
+SE,Sweden,Europe,538,210287.88,28655.4,30,5.58
+ES,Spain,Europe,507,194411.12,28692.66,31,6.11
+CH,Switzerland,Europe,488,168294.13,23434.67,34,6.97
+PL,Poland,Europe,406,163371.83,15041.78,18,4.43
+BR,Brazil,Latin America,355,153661.1,12633.07,21,5.92
+SG,Singapore,Asia-Pacific,429,142014.34,18070.15,22,5.13
+BE,Belgium,Europe,318,118264.88,20595.62,21,6.6
+AT,Austria,Europe,252,104987.65,12016.08,15,5.95
+MX,Mexico,Latin America,284,99435.61,17534.88,25,8.8
+DK,Denmark,Europe,231,94929.01,10872.83,17,7.36
+IE,Ireland,Europe,198,80034.08,8667.14,9,4.55
+AE,United Arab Emirates,Middle East,202,79159.69,7879.55,6,2.97
+NO,Norway,Europe,163,61541.25,9793.66,14,8.59
+NZ,New Zealand,Asia-Pacific,123,52331.4,4730.35,3,2.44

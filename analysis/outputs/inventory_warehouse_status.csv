@@ -1,0 +1,16 @@
+warehouse_code,stock_status,sku_rows,value_usd
+WH-APAC,Discontinued,28,3250.1800000000003
+WH-APAC,In Stock,341,1011566.61
+WH-APAC,Low Stock,64,43921.82
+WH-APAC,Out of Stock,18,0.0
+WH-APAC,Overstock,49,281693.6
+WH-EU,Discontinued,28,752.24
+WH-EU,In Stock,317,895532.64
+WH-EU,Low Stock,69,37745.69
+WH-EU,Out of Stock,17,0.0
+WH-EU,Overstock,69,530259.5
+WH-NA,Discontinued,28,3197.54
+WH-NA,In Stock,329,1025260.69
+WH-NA,Low Stock,62,62587.99
+WH-NA,Out of Stock,28,0.0
+WH-NA,Overstock,53,298378.73
